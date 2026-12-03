@@ -1,0 +1,1801 @@
+student_id,class_year,residency,meal_plan
+S00001,Graduate,Commuter,Commuter Block 50
+S00002,Sophomore,Resident,Unlimited
+S00003,Senior,Commuter,Dining Dollars Only
+S00004,Senior,Commuter,Commuter Block 50
+S00005,Graduate,Commuter,Commuter Block 25
+S00006,Freshman,Resident,14 per week
+S00007,Sophomore,Commuter,Dining Dollars Only
+S00008,Graduate,Commuter,Commuter Block 25
+S00009,Junior,Commuter,Commuter Block 25
+S00010,Freshman,Resident,14 per week
+S00011,Sophomore,Resident,14 per week
+S00012,Freshman,Resident,14 per week
+S00013,Freshman,Commuter,Commuter Block 50
+S00014,Freshman,Resident,Unlimited
+S00015,Graduate,Resident,14 per week
+S00016,Sophomore,Resident,14 per week
+S00017,Freshman,Resident,Unlimited
+S00018,Sophomore,Resident,Unlimited
+S00019,Freshman,Resident,14 per week
+S00020,Freshman,Resident,Unlimited
+S00021,Freshman,Resident,10 per week
+S00022,Junior,Commuter,Dining Dollars Only
+S00023,Junior,Resident,14 per week
+S00024,Graduate,Commuter,Commuter Block 25
+S00025,Freshman,Resident,Unlimited
+S00026,Sophomore,Resident,14 per week
+S00027,Freshman,Resident,Unlimited
+S00028,Sophomore,Resident,Unlimited
+S00029,Graduate,Commuter,Dining Dollars Only
+S00030,Graduate,Resident,10 per week
+S00031,Senior,Resident,14 per week
+S00032,Senior,Commuter,Commuter Block 25
+S00033,Freshman,Resident,10 per week
+S00034,Sophomore,Resident,14 per week
+S00035,Senior,Resident,Unlimited
+S00036,Senior,Resident,Unlimited
+S00037,Junior,Commuter,Commuter Block 25
+S00038,Senior,Commuter,Commuter Block 50
+S00039,Senior,Commuter,Commuter Block 25
+S00040,Sophomore,Resident,14 per week
+S00041,Sophomore,Resident,Unlimited
+S00042,Sophomore,Resident,Unlimited
+S00043,Senior,Commuter,Dining Dollars Only
+S00044,Sophomore,Commuter,Commuter Block 50
+S00045,Junior,Commuter,Dining Dollars Only
+S00046,Sophomore,Resident,Unlimited
+S00047,Freshman,Resident,14 per week
+S00048,Graduate,Commuter,Commuter Block 25
+S00049,Junior,Commuter,Dining Dollars Only
+S00050,Graduate,Commuter,Dining Dollars Only
+S00051,Freshman,Resident,Unlimited
+S00052,Graduate,Resident,14 per week
+S00053,Sophomore,Commuter,Commuter Block 50
+S00054,Sophomore,Commuter,Dining Dollars Only
+S00055,Junior,Resident,14 per week
+S00056,Senior,Commuter,Commuter Block 25
+S00057,Graduate,Commuter,Commuter Block 50
+S00058,Graduate,Commuter,Dining Dollars Only
+S00059,Graduate,Commuter,Commuter Block 50
+S00060,Junior,Commuter,Dining Dollars Only
+S00061,Sophomore,Resident,14 per week
+S00062,Freshman,Resident,14 per week
+S00063,Sophomore,Resident,14 per week
+S00064,Sophomore,Resident,14 per week
+S00065,Junior,Resident,Unlimited
+S00066,Junior,Resident,10 per week
+S00067,Freshman,Commuter,Commuter Block 25
+S00068,Sophomore,Resident,14 per week
+S00069,Senior,Commuter,Commuter Block 50
+S00070,Junior,Commuter,Commuter Block 50
+S00071,Freshman,Resident,14 per week
+S00072,Freshman,Resident,10 per week
+S00073,Freshman,Resident,Unlimited
+S00074,Senior,Commuter,Dining Dollars Only
+S00075,Graduate,Commuter,Commuter Block 25
+S00076,Sophomore,Resident,14 per week
+S00077,Graduate,Commuter,Dining Dollars Only
+S00078,Senior,Commuter,Commuter Block 25
+S00079,Freshman,Resident,10 per week
+S00080,Senior,Resident,10 per week
+S00081,Junior,Resident,10 per week
+S00082,Junior,Commuter,Dining Dollars Only
+S00083,Junior,Commuter,Commuter Block 50
+S00084,Graduate,Commuter,Commuter Block 25
+S00085,Freshman,Resident,10 per week
+S00086,Graduate,Commuter,Commuter Block 25
+S00087,Sophomore,Commuter,Dining Dollars Only
+S00088,Senior,Commuter,Commuter Block 25
+S00089,Freshman,Resident,14 per week
+S00090,Freshman,Resident,Unlimited
+S00091,Freshman,Resident,Unlimited
+S00092,Junior,Resident,14 per week
+S00093,Sophomore,Resident,Unlimited
+S00094,Sophomore,Commuter,Commuter Block 50
+S00095,Graduate,Commuter,Commuter Block 25
+S00096,Sophomore,Resident,10 per week
+S00097,Senior,Resident,14 per week
+S00098,Junior,Commuter,Commuter Block 25
+S00099,Freshman,Commuter,Commuter Block 25
+S00100,Freshman,Resident,Unlimited
+S00101,Freshman,Resident,14 per week
+S00102,Freshman,Resident,14 per week
+S00103,Senior,Resident,10 per week
+S00104,Senior,Commuter,Commuter Block 50
+S00105,Junior,Commuter,Commuter Block 50
+S00106,Freshman,Resident,14 per week
+S00107,Junior,Commuter,Commuter Block 50
+S00108,Junior,Resident,14 per week
+S00109,Junior,Commuter,Commuter Block 50
+S00110,Freshman,Resident,14 per week
+S00111,Freshman,Resident,14 per week
+S00112,Sophomore,Commuter,Commuter Block 25
+S00113,Senior,Resident,Unlimited
+S00114,Junior,Commuter,Commuter Block 50
+S00115,Sophomore,Commuter,Commuter Block 25
+S00116,Senior,Resident,Unlimited
+S00117,Sophomore,Resident,Unlimited
+S00118,Sophomore,Commuter,Dining Dollars Only
+S00119,Junior,Commuter,Commuter Block 50
+S00120,Freshman,Resident,Unlimited
+S00121,Junior,Resident,14 per week
+S00122,Freshman,Resident,10 per week
+S00123,Freshman,Resident,Unlimited
+S00124,Junior,Resident,10 per week
+S00125,Graduate,Commuter,Dining Dollars Only
+S00126,Sophomore,Resident,14 per week
+S00127,Junior,Resident,Unlimited
+S00128,Sophomore,Resident,10 per week
+S00129,Sophomore,Resident,Unlimited
+S00130,Junior,Resident,14 per week
+S00131,Junior,Resident,10 per week
+S00132,Freshman,Resident,14 per week
+S00133,Freshman,Commuter,Commuter Block 50
+S00134,Sophomore,Commuter,Commuter Block 50
+S00135,Sophomore,Resident,Unlimited
+S00136,Sophomore,Commuter,Commuter Block 50
+S00137,Freshman,Resident,14 per week
+S00138,Graduate,Commuter,Dining Dollars Only
+S00139,Sophomore,Commuter,Commuter Block 25
+S00140,Junior,Commuter,Dining Dollars Only
+S00141,Sophomore,Resident,Unlimited
+S00142,Freshman,Resident,Unlimited
+S00143,Senior,Resident,Unlimited
+S00144,Sophomore,Resident,Unlimited
+S00145,Sophomore,Commuter,Dining Dollars Only
+S00146,Freshman,Resident,14 per week
+S00147,Junior,Resident,10 per week
+S00148,Graduate,Commuter,Commuter Block 25
+S00149,Graduate,Commuter,Commuter Block 50
+S00150,Freshman,Resident,14 per week
+S00151,Junior,Commuter,Commuter Block 50
+S00152,Senior,Commuter,Commuter Block 25
+S00153,Sophomore,Resident,Unlimited
+S00154,Junior,Resident,14 per week
+S00155,Freshman,Resident,Unlimited
+S00156,Sophomore,Commuter,Commuter Block 25
+S00157,Junior,Commuter,Dining Dollars Only
+S00158,Sophomore,Resident,14 per week
+S00159,Junior,Resident,Unlimited
+S00160,Sophomore,Resident,Unlimited
+S00161,Sophomore,Resident,Unlimited
+S00162,Junior,Resident,14 per week
+S00163,Freshman,Resident,14 per week
+S00164,Freshman,Resident,Unlimited
+S00165,Sophomore,Commuter,Commuter Block 50
+S00166,Graduate,Resident,Unlimited
+S00167,Junior,Commuter,Dining Dollars Only
+S00168,Graduate,Commuter,Commuter Block 50
+S00169,Freshman,Commuter,Commuter Block 25
+S00170,Sophomore,Resident,14 per week
+S00171,Freshman,Resident,10 per week
+S00172,Senior,Resident,14 per week
+S00173,Freshman,Resident,10 per week
+S00174,Freshman,Resident,14 per week
+S00175,Junior,Commuter,Commuter Block 25
+S00176,Sophomore,Resident,14 per week
+S00177,Freshman,Commuter,Commuter Block 25
+S00178,Sophomore,Commuter,Dining Dollars Only
+S00179,Sophomore,Commuter,Dining Dollars Only
+S00180,Freshman,Resident,14 per week
+S00181,Senior,Commuter,Commuter Block 25
+S00182,Junior,Resident,Unlimited
+S00183,Sophomore,Resident,Unlimited
+S00184,Sophomore,Resident,14 per week
+S00185,Senior,Resident,14 per week
+S00186,Freshman,Resident,14 per week
+S00187,Junior,Commuter,Commuter Block 50
+S00188,Graduate,Resident,Unlimited
+S00189,Junior,Resident,Unlimited
+S00190,Graduate,Commuter,Dining Dollars Only
+S00191,Freshman,Resident,14 per week
+S00192,Freshman,Commuter,Commuter Block 50
+S00193,Freshman,Resident,14 per week
+S00194,Junior,Resident,14 per week
+S00195,Sophomore,Commuter,Dining Dollars Only
+S00196,Freshman,Resident,14 per week
+S00197,Senior,Resident,Unlimited
+S00198,Freshman,Resident,Unlimited
+S00199,Freshman,Resident,14 per week
+S00200,Freshman,Resident,14 per week
+S00201,Sophomore,Commuter,Commuter Block 25
+S00202,Sophomore,Resident,14 per week
+S00203,Junior,Resident,14 per week
+S00204,Freshman,Resident,14 per week
+S00205,Senior,Resident,14 per week
+S00206,Graduate,Resident,Unlimited
+S00207,Junior,Resident,10 per week
+S00208,Junior,Resident,14 per week
+S00209,Graduate,Commuter,Dining Dollars Only
+S00210,Freshman,Resident,Unlimited
+S00211,Junior,Commuter,Commuter Block 50
+S00212,Graduate,Commuter,Commuter Block 50
+S00213,Freshman,Resident,14 per week
+S00214,Senior,Resident,10 per week
+S00215,Sophomore,Resident,14 per week
+S00216,Freshman,Resident,10 per week
+S00217,Freshman,Resident,Unlimited
+S00218,Graduate,Commuter,Commuter Block 50
+S00219,Senior,Resident,14 per week
+S00220,Senior,Commuter,Commuter Block 50
+S00221,Junior,Resident,14 per week
+S00222,Freshman,Resident,10 per week
+S00223,Sophomore,Resident,10 per week
+S00224,Freshman,Resident,14 per week
+S00225,Freshman,Resident,10 per week
+S00226,Senior,Commuter,Commuter Block 25
+S00227,Sophomore,Commuter,Commuter Block 25
+S00228,Graduate,Commuter,Commuter Block 50
+S00229,Freshman,Resident,10 per week
+S00230,Sophomore,Commuter,Commuter Block 25
+S00231,Junior,Commuter,Commuter Block 25
+S00232,Sophomore,Resident,14 per week
+S00233,Sophomore,Commuter,Dining Dollars Only
+S00234,Graduate,Commuter,Commuter Block 25
+S00235,Freshman,Resident,10 per week
+S00236,Freshman,Resident,Unlimited
+S00237,Junior,Commuter,Dining Dollars Only
+S00238,Senior,Commuter,Dining Dollars Only
+S00239,Junior,Commuter,Dining Dollars Only
+S00240,Sophomore,Resident,10 per week
+S00241,Freshman,Resident,14 per week
+S00242,Freshman,Resident,Unlimited
+S00243,Freshman,Resident,14 per week
+S00244,Graduate,Commuter,Commuter Block 50
+S00245,Freshman,Resident,Unlimited
+S00246,Freshman,Commuter,Dining Dollars Only
+S00247,Sophomore,Commuter,Commuter Block 50
+S00248,Freshman,Resident,Unlimited
+S00249,Freshman,Resident,14 per week
+S00250,Graduate,Commuter,Commuter Block 25
+S00251,Sophomore,Commuter,Commuter Block 25
+S00252,Graduate,Resident,10 per week
+S00253,Sophomore,Commuter,Commuter Block 50
+S00254,Sophomore,Resident,Unlimited
+S00255,Senior,Resident,14 per week
+S00256,Freshman,Resident,10 per week
+S00257,Junior,Resident,10 per week
+S00258,Sophomore,Resident,Unlimited
+S00259,Freshman,Commuter,Commuter Block 50
+S00260,Junior,Resident,14 per week
+S00261,Sophomore,Commuter,Dining Dollars Only
+S00262,Sophomore,Commuter,Commuter Block 25
+S00263,Graduate,Commuter,Dining Dollars Only
+S00264,Junior,Resident,14 per week
+S00265,Sophomore,Resident,10 per week
+S00266,Graduate,Commuter,Dining Dollars Only
+S00267,Junior,Commuter,Dining Dollars Only
+S00268,Freshman,Resident,14 per week
+S00269,Senior,Commuter,Commuter Block 50
+S00270,Senior,Resident,Unlimited
+S00271,Junior,Commuter,Dining Dollars Only
+S00272,Junior,Resident,10 per week
+S00273,Sophomore,Resident,10 per week
+S00274,Sophomore,Resident,14 per week
+S00275,Graduate,Commuter,Commuter Block 50
+S00276,Sophomore,Resident,14 per week
+S00277,Junior,Commuter,Dining Dollars Only
+S00278,Freshman,Resident,10 per week
+S00279,Junior,Commuter,Dining Dollars Only
+S00280,Freshman,Resident,10 per week
+S00281,Freshman,Resident,14 per week
+S00282,Freshman,Commuter,Dining Dollars Only
+S00283,Sophomore,Resident,Unlimited
+S00284,Senior,Commuter,Commuter Block 25
+S00285,Freshman,Resident,14 per week
+S00286,Freshman,Resident,14 per week
+S00287,Freshman,Resident,Unlimited
+S00288,Freshman,Resident,Unlimited
+S00289,Sophomore,Resident,14 per week
+S00290,Senior,Commuter,Commuter Block 50
+S00291,Graduate,Resident,14 per week
+S00292,Junior,Resident,10 per week
+S00293,Junior,Commuter,Commuter Block 25
+S00294,Freshman,Resident,14 per week
+S00295,Sophomore,Commuter,Commuter Block 25
+S00296,Freshman,Resident,14 per week
+S00297,Junior,Commuter,Dining Dollars Only
+S00298,Senior,Commuter,Commuter Block 25
+S00299,Freshman,Resident,10 per week
+S00300,Sophomore,Commuter,Commuter Block 50
+S00301,Freshman,Commuter,Commuter Block 25
+S00302,Junior,Commuter,Dining Dollars Only
+S00303,Sophomore,Resident,10 per week
+S00304,Sophomore,Resident,Unlimited
+S00305,Sophomore,Commuter,Commuter Block 25
+S00306,Sophomore,Commuter,Commuter Block 50
+S00307,Sophomore,Resident,14 per week
+S00308,Senior,Resident,Unlimited
+S00309,Sophomore,Commuter,Commuter Block 50
+S00310,Junior,Resident,14 per week
+S00311,Freshman,Resident,14 per week
+S00312,Senior,Commuter,Commuter Block 25
+S00313,Senior,Resident,14 per week
+S00314,Freshman,Commuter,Dining Dollars Only
+S00315,Graduate,Resident,Unlimited
+S00316,Freshman,Resident,Unlimited
+S00317,Freshman,Resident,14 per week
+S00318,Freshman,Resident,14 per week
+S00319,Senior,Commuter,Commuter Block 50
+S00320,Junior,Resident,Unlimited
+S00321,Senior,Commuter,Dining Dollars Only
+S00322,Junior,Resident,Unlimited
+S00323,Junior,Commuter,Commuter Block 25
+S00324,Junior,Resident,14 per week
+S00325,Senior,Commuter,Dining Dollars Only
+S00326,Freshman,Resident,Unlimited
+S00327,Graduate,Resident,14 per week
+S00328,Freshman,Resident,10 per week
+S00329,Graduate,Commuter,Commuter Block 25
+S00330,Freshman,Resident,10 per week
+S00331,Sophomore,Commuter,Commuter Block 25
+S00332,Freshman,Resident,14 per week
+S00333,Freshman,Resident,14 per week
+S00334,Graduate,Commuter,Commuter Block 50
+S00335,Freshman,Resident,Unlimited
+S00336,Freshman,Resident,14 per week
+S00337,Junior,Commuter,Commuter Block 25
+S00338,Freshman,Resident,10 per week
+S00339,Freshman,Resident,Unlimited
+S00340,Freshman,Resident,14 per week
+S00341,Sophomore,Resident,14 per week
+S00342,Freshman,Resident,10 per week
+S00343,Sophomore,Commuter,Commuter Block 50
+S00344,Graduate,Commuter,Commuter Block 25
+S00345,Junior,Commuter,Commuter Block 50
+S00346,Sophomore,Resident,14 per week
+S00347,Sophomore,Resident,14 per week
+S00348,Graduate,Commuter,Dining Dollars Only
+S00349,Junior,Commuter,Commuter Block 25
+S00350,Junior,Resident,Unlimited
+S00351,Junior,Commuter,Commuter Block 50
+S00352,Senior,Commuter,Dining Dollars Only
+S00353,Senior,Resident,10 per week
+S00354,Graduate,Commuter,Commuter Block 25
+S00355,Junior,Commuter,Commuter Block 50
+S00356,Senior,Commuter,Dining Dollars Only
+S00357,Freshman,Commuter,Dining Dollars Only
+S00358,Sophomore,Resident,14 per week
+S00359,Senior,Commuter,Dining Dollars Only
+S00360,Freshman,Commuter,Commuter Block 50
+S00361,Sophomore,Resident,Unlimited
+S00362,Freshman,Resident,Unlimited
+S00363,Freshman,Resident,Unlimited
+S00364,Freshman,Resident,10 per week
+S00365,Graduate,Commuter,Commuter Block 50
+S00366,Junior,Commuter,Commuter Block 25
+S00367,Graduate,Resident,10 per week
+S00368,Freshman,Resident,Unlimited
+S00369,Sophomore,Commuter,Commuter Block 25
+S00370,Senior,Commuter,Commuter Block 25
+S00371,Freshman,Resident,Unlimited
+S00372,Senior,Resident,Unlimited
+S00373,Junior,Resident,14 per week
+S00374,Sophomore,Resident,Unlimited
+S00375,Freshman,Resident,Unlimited
+S00376,Sophomore,Resident,10 per week
+S00377,Senior,Commuter,Commuter Block 25
+S00378,Graduate,Resident,14 per week
+S00379,Freshman,Resident,14 per week
+S00380,Freshman,Commuter,Dining Dollars Only
+S00381,Graduate,Commuter,Commuter Block 25
+S00382,Graduate,Commuter,Commuter Block 50
+S00383,Graduate,Commuter,Commuter Block 25
+S00384,Graduate,Commuter,Commuter Block 50
+S00385,Freshman,Resident,Unlimited
+S00386,Freshman,Resident,14 per week
+S00387,Junior,Commuter,Dining Dollars Only
+S00388,Freshman,Resident,Unlimited
+S00389,Freshman,Resident,Unlimited
+S00390,Senior,Commuter,Commuter Block 25
+S00391,Freshman,Resident,14 per week
+S00392,Sophomore,Commuter,Commuter Block 25
+S00393,Graduate,Commuter,Dining Dollars Only
+S00394,Senior,Commuter,Dining Dollars Only
+S00395,Senior,Resident,Unlimited
+S00396,Freshman,Resident,14 per week
+S00397,Sophomore,Commuter,Dining Dollars Only
+S00398,Freshman,Resident,14 per week
+S00399,Junior,Resident,Unlimited
+S00400,Junior,Commuter,Dining Dollars Only
+S00401,Sophomore,Resident,14 per week
+S00402,Senior,Commuter,Commuter Block 25
+S00403,Junior,Resident,Unlimited
+S00404,Graduate,Resident,Unlimited
+S00405,Junior,Commuter,Dining Dollars Only
+S00406,Junior,Commuter,Dining Dollars Only
+S00407,Freshman,Resident,14 per week
+S00408,Junior,Commuter,Dining Dollars Only
+S00409,Sophomore,Resident,14 per week
+S00410,Freshman,Resident,Unlimited
+S00411,Freshman,Resident,Unlimited
+S00412,Junior,Commuter,Commuter Block 50
+S00413,Freshman,Resident,Unlimited
+S00414,Senior,Commuter,Dining Dollars Only
+S00415,Freshman,Resident,Unlimited
+S00416,Freshman,Commuter,Commuter Block 25
+S00417,Sophomore,Resident,10 per week
+S00418,Sophomore,Resident,10 per week
+S00419,Junior,Resident,Unlimited
+S00420,Senior,Resident,14 per week
+S00421,Senior,Commuter,Dining Dollars Only
+S00422,Freshman,Commuter,Commuter Block 50
+S00423,Junior,Commuter,Dining Dollars Only
+S00424,Junior,Resident,14 per week
+S00425,Graduate,Commuter,Commuter Block 50
+S00426,Sophomore,Commuter,Commuter Block 50
+S00427,Freshman,Resident,10 per week
+S00428,Sophomore,Resident,10 per week
+S00429,Freshman,Resident,14 per week
+S00430,Graduate,Commuter,Dining Dollars Only
+S00431,Senior,Commuter,Commuter Block 25
+S00432,Sophomore,Resident,Unlimited
+S00433,Senior,Commuter,Commuter Block 50
+S00434,Graduate,Resident,14 per week
+S00435,Freshman,Resident,Unlimited
+S00436,Senior,Resident,Unlimited
+S00437,Sophomore,Resident,Unlimited
+S00438,Sophomore,Commuter,Commuter Block 50
+S00439,Graduate,Commuter,Dining Dollars Only
+S00440,Sophomore,Resident,Unlimited
+S00441,Graduate,Commuter,Dining Dollars Only
+S00442,Junior,Commuter,Commuter Block 25
+S00443,Freshman,Resident,Unlimited
+S00444,Sophomore,Resident,Unlimited
+S00445,Senior,Resident,Unlimited
+S00446,Sophomore,Commuter,Commuter Block 25
+S00447,Sophomore,Resident,14 per week
+S00448,Sophomore,Commuter,Commuter Block 50
+S00449,Junior,Commuter,Commuter Block 50
+S00450,Senior,Resident,Unlimited
+S00451,Junior,Resident,14 per week
+S00452,Senior,Commuter,Commuter Block 25
+S00453,Sophomore,Resident,Unlimited
+S00454,Freshman,Resident,Unlimited
+S00455,Graduate,Resident,14 per week
+S00456,Junior,Resident,Unlimited
+S00457,Graduate,Commuter,Commuter Block 50
+S00458,Junior,Resident,10 per week
+S00459,Sophomore,Resident,Unlimited
+S00460,Sophomore,Commuter,Dining Dollars Only
+S00461,Freshman,Resident,14 per week
+S00462,Freshman,Resident,10 per week
+S00463,Senior,Commuter,Dining Dollars Only
+S00464,Graduate,Commuter,Commuter Block 50
+S00465,Freshman,Resident,10 per week
+S00466,Freshman,Commuter,Commuter Block 25
+S00467,Freshman,Resident,14 per week
+S00468,Freshman,Resident,Unlimited
+S00469,Graduate,Commuter,Dining Dollars Only
+S00470,Junior,Resident,14 per week
+S00471,Sophomore,Resident,14 per week
+S00472,Junior,Commuter,Dining Dollars Only
+S00473,Freshman,Resident,10 per week
+S00474,Junior,Commuter,Commuter Block 50
+S00475,Senior,Resident,14 per week
+S00476,Senior,Resident,14 per week
+S00477,Sophomore,Commuter,Commuter Block 25
+S00478,Junior,Resident,14 per week
+S00479,Freshman,Resident,10 per week
+S00480,Graduate,Commuter,Commuter Block 50
+S00481,Graduate,Resident,10 per week
+S00482,Senior,Commuter,Commuter Block 50
+S00483,Junior,Resident,14 per week
+S00484,Graduate,Commuter,Commuter Block 25
+S00485,Senior,Commuter,Dining Dollars Only
+S00486,Junior,Commuter,Commuter Block 50
+S00487,Junior,Resident,10 per week
+S00488,Sophomore,Resident,10 per week
+S00489,Senior,Resident,14 per week
+S00490,Graduate,Commuter,Commuter Block 25
+S00491,Graduate,Resident,Unlimited
+S00492,Freshman,Resident,Unlimited
+S00493,Freshman,Resident,10 per week
+S00494,Senior,Commuter,Dining Dollars Only
+S00495,Graduate,Commuter,Dining Dollars Only
+S00496,Senior,Commuter,Commuter Block 25
+S00497,Senior,Resident,14 per week
+S00498,Sophomore,Resident,Unlimited
+S00499,Senior,Commuter,Commuter Block 25
+S00500,Freshman,Resident,Unlimited
+S00501,Freshman,Resident,Unlimited
+S00502,Senior,Resident,10 per week
+S00503,Graduate,Commuter,Dining Dollars Only
+S00504,Junior,Commuter,Dining Dollars Only
+S00505,Senior,Commuter,Commuter Block 50
+S00506,Sophomore,Commuter,Dining Dollars Only
+S00507,Sophomore,Commuter,Commuter Block 50
+S00508,Freshman,Resident,Unlimited
+S00509,Junior,Commuter,Dining Dollars Only
+S00510,Senior,Commuter,Commuter Block 50
+S00511,Freshman,Resident,14 per week
+S00512,Sophomore,Commuter,Commuter Block 50
+S00513,Sophomore,Resident,Unlimited
+S00514,Freshman,Resident,Unlimited
+S00515,Junior,Commuter,Commuter Block 25
+S00516,Sophomore,Resident,10 per week
+S00517,Freshman,Resident,Unlimited
+S00518,Sophomore,Resident,Unlimited
+S00519,Freshman,Commuter,Commuter Block 25
+S00520,Sophomore,Resident,Unlimited
+S00521,Junior,Commuter,Commuter Block 50
+S00522,Sophomore,Resident,10 per week
+S00523,Freshman,Resident,Unlimited
+S00524,Sophomore,Resident,Unlimited
+S00525,Sophomore,Commuter,Dining Dollars Only
+S00526,Freshman,Resident,14 per week
+S00527,Freshman,Resident,Unlimited
+S00528,Senior,Resident,14 per week
+S00529,Graduate,Commuter,Commuter Block 25
+S00530,Sophomore,Resident,Unlimited
+S00531,Freshman,Resident,10 per week
+S00532,Freshman,Resident,10 per week
+S00533,Sophomore,Resident,14 per week
+S00534,Freshman,Commuter,Dining Dollars Only
+S00535,Sophomore,Commuter,Commuter Block 50
+S00536,Freshman,Resident,Unlimited
+S00537,Graduate,Commuter,Dining Dollars Only
+S00538,Junior,Resident,14 per week
+S00539,Junior,Commuter,Commuter Block 25
+S00540,Freshman,Resident,10 per week
+S00541,Junior,Resident,10 per week
+S00542,Freshman,Resident,Unlimited
+S00543,Senior,Commuter,Commuter Block 25
+S00544,Graduate,Resident,Unlimited
+S00545,Sophomore,Resident,14 per week
+S00546,Graduate,Commuter,Commuter Block 25
+S00547,Graduate,Commuter,Commuter Block 50
+S00548,Junior,Commuter,Commuter Block 50
+S00549,Junior,Commuter,Dining Dollars Only
+S00550,Sophomore,Resident,14 per week
+S00551,Junior,Commuter,Commuter Block 25
+S00552,Sophomore,Resident,14 per week
+S00553,Junior,Resident,Unlimited
+S00554,Senior,Commuter,Dining Dollars Only
+S00555,Sophomore,Resident,Unlimited
+S00556,Freshman,Resident,14 per week
+S00557,Senior,Resident,Unlimited
+S00558,Freshman,Resident,Unlimited
+S00559,Sophomore,Resident,Unlimited
+S00560,Junior,Commuter,Commuter Block 25
+S00561,Junior,Resident,Unlimited
+S00562,Sophomore,Commuter,Dining Dollars Only
+S00563,Freshman,Resident,Unlimited
+S00564,Graduate,Commuter,Commuter Block 25
+S00565,Sophomore,Resident,14 per week
+S00566,Sophomore,Resident,10 per week
+S00567,Freshman,Resident,10 per week
+S00568,Senior,Commuter,Commuter Block 25
+S00569,Graduate,Commuter,Commuter Block 50
+S00570,Freshman,Commuter,Dining Dollars Only
+S00571,Sophomore,Commuter,Commuter Block 25
+S00572,Freshman,Commuter,Commuter Block 25
+S00573,Sophomore,Resident,10 per week
+S00574,Freshman,Resident,14 per week
+S00575,Graduate,Commuter,Commuter Block 50
+S00576,Graduate,Commuter,Commuter Block 25
+S00577,Freshman,Resident,10 per week
+S00578,Sophomore,Resident,14 per week
+S00579,Freshman,Commuter,Dining Dollars Only
+S00580,Freshman,Resident,10 per week
+S00581,Junior,Resident,10 per week
+S00582,Freshman,Resident,14 per week
+S00583,Freshman,Resident,14 per week
+S00584,Freshman,Resident,14 per week
+S00585,Junior,Resident,Unlimited
+S00586,Sophomore,Resident,14 per week
+S00587,Freshman,Resident,Unlimited
+S00588,Freshman,Resident,10 per week
+S00589,Junior,Commuter,Commuter Block 50
+S00590,Sophomore,Commuter,Dining Dollars Only
+S00591,Freshman,Resident,14 per week
+S00592,Sophomore,Commuter,Dining Dollars Only
+S00593,Sophomore,Commuter,Commuter Block 25
+S00594,Senior,Commuter,Dining Dollars Only
+S00595,Freshman,Resident,10 per week
+S00596,Sophomore,Commuter,Commuter Block 50
+S00597,Sophomore,Resident,14 per week
+S00598,Freshman,Resident,10 per week
+S00599,Sophomore,Commuter,Commuter Block 50
+S00600,Sophomore,Commuter,Commuter Block 25
+S00601,Freshman,Resident,14 per week
+S00602,Freshman,Resident,14 per week
+S00603,Senior,Resident,Unlimited
+S00604,Senior,Commuter,Commuter Block 25
+S00605,Senior,Resident,14 per week
+S00606,Junior,Commuter,Commuter Block 25
+S00607,Sophomore,Commuter,Dining Dollars Only
+S00608,Junior,Resident,Unlimited
+S00609,Sophomore,Resident,10 per week
+S00610,Freshman,Resident,14 per week
+S00611,Senior,Resident,10 per week
+S00612,Graduate,Commuter,Dining Dollars Only
+S00613,Graduate,Commuter,Commuter Block 25
+S00614,Sophomore,Resident,Unlimited
+S00615,Junior,Commuter,Commuter Block 25
+S00616,Junior,Resident,10 per week
+S00617,Freshman,Resident,Unlimited
+S00618,Freshman,Resident,Unlimited
+S00619,Freshman,Resident,10 per week
+S00620,Freshman,Resident,14 per week
+S00621,Junior,Commuter,Commuter Block 25
+S00622,Sophomore,Commuter,Commuter Block 50
+S00623,Sophomore,Commuter,Dining Dollars Only
+S00624,Freshman,Resident,14 per week
+S00625,Freshman,Resident,14 per week
+S00626,Freshman,Resident,Unlimited
+S00627,Junior,Resident,14 per week
+S00628,Junior,Commuter,Dining Dollars Only
+S00629,Junior,Commuter,Commuter Block 25
+S00630,Freshman,Resident,10 per week
+S00631,Sophomore,Commuter,Dining Dollars Only
+S00632,Sophomore,Resident,Unlimited
+S00633,Sophomore,Commuter,Commuter Block 50
+S00634,Sophomore,Resident,10 per week
+S00635,Graduate,Commuter,Commuter Block 25
+S00636,Sophomore,Commuter,Commuter Block 25
+S00637,Senior,Resident,14 per week
+S00638,Sophomore,Resident,10 per week
+S00639,Senior,Commuter,Commuter Block 25
+S00640,Freshman,Resident,Unlimited
+S00641,Freshman,Resident,14 per week
+S00642,Sophomore,Resident,14 per week
+S00643,Senior,Commuter,Commuter Block 50
+S00644,Junior,Commuter,Commuter Block 25
+S00645,Sophomore,Resident,10 per week
+S00646,Graduate,Commuter,Commuter Block 25
+S00647,Sophomore,Resident,Unlimited
+S00648,Senior,Resident,10 per week
+S00649,Freshman,Resident,14 per week
+S00650,Senior,Commuter,Commuter Block 50
+S00651,Freshman,Resident,Unlimited
+S00652,Sophomore,Commuter,Commuter Block 25
+S00653,Senior,Commuter,Commuter Block 25
+S00654,Sophomore,Commuter,Commuter Block 50
+S00655,Freshman,Resident,Unlimited
+S00656,Freshman,Resident,14 per week
+S00657,Senior,Resident,14 per week
+S00658,Sophomore,Resident,Unlimited
+S00659,Sophomore,Resident,Unlimited
+S00660,Graduate,Commuter,Commuter Block 50
+S00661,Junior,Resident,Unlimited
+S00662,Sophomore,Resident,10 per week
+S00663,Senior,Resident,14 per week
+S00664,Senior,Commuter,Commuter Block 25
+S00665,Freshman,Resident,Unlimited
+S00666,Junior,Resident,Unlimited
+S00667,Senior,Resident,10 per week
+S00668,Junior,Commuter,Commuter Block 50
+S00669,Sophomore,Resident,10 per week
+S00670,Senior,Resident,Unlimited
+S00671,Junior,Resident,10 per week
+S00672,Senior,Commuter,Commuter Block 50
+S00673,Senior,Resident,14 per week
+S00674,Junior,Commuter,Dining Dollars Only
+S00675,Junior,Resident,Unlimited
+S00676,Sophomore,Resident,10 per week
+S00677,Senior,Resident,Unlimited
+S00678,Sophomore,Commuter,Commuter Block 50
+S00679,Junior,Resident,Unlimited
+S00680,Freshman,Resident,Unlimited
+S00681,Sophomore,Commuter,Commuter Block 50
+S00682,Senior,Commuter,Commuter Block 25
+S00683,Senior,Resident,14 per week
+S00684,Junior,Commuter,Dining Dollars Only
+S00685,Graduate,Commuter,Dining Dollars Only
+S00686,Junior,Commuter,Dining Dollars Only
+S00687,Freshman,Resident,Unlimited
+S00688,Graduate,Commuter,Commuter Block 25
+S00689,Sophomore,Resident,Unlimited
+S00690,Junior,Resident,10 per week
+S00691,Freshman,Resident,Unlimited
+S00692,Junior,Commuter,Dining Dollars Only
+S00693,Sophomore,Resident,Unlimited
+S00694,Freshman,Resident,14 per week
+S00695,Freshman,Resident,Unlimited
+S00696,Sophomore,Commuter,Commuter Block 50
+S00697,Junior,Resident,Unlimited
+S00698,Sophomore,Resident,Unlimited
+S00699,Freshman,Resident,14 per week
+S00700,Junior,Commuter,Commuter Block 50
+S00701,Senior,Resident,14 per week
+S00702,Freshman,Resident,Unlimited
+S00703,Freshman,Resident,Unlimited
+S00704,Sophomore,Resident,Unlimited
+S00705,Sophomore,Resident,10 per week
+S00706,Graduate,Resident,Unlimited
+S00707,Sophomore,Resident,14 per week
+S00708,Junior,Commuter,Commuter Block 50
+S00709,Freshman,Resident,Unlimited
+S00710,Freshman,Resident,14 per week
+S00711,Junior,Resident,Unlimited
+S00712,Sophomore,Resident,10 per week
+S00713,Sophomore,Commuter,Dining Dollars Only
+S00714,Sophomore,Resident,10 per week
+S00715,Sophomore,Commuter,Commuter Block 25
+S00716,Senior,Commuter,Commuter Block 50
+S00717,Sophomore,Resident,10 per week
+S00718,Sophomore,Resident,14 per week
+S00719,Junior,Commuter,Dining Dollars Only
+S00720,Sophomore,Commuter,Dining Dollars Only
+S00721,Sophomore,Resident,Unlimited
+S00722,Sophomore,Resident,Unlimited
+S00723,Senior,Commuter,Commuter Block 50
+S00724,Freshman,Resident,Unlimited
+S00725,Freshman,Resident,14 per week
+S00726,Junior,Resident,Unlimited
+S00727,Senior,Commuter,Commuter Block 50
+S00728,Sophomore,Resident,10 per week
+S00729,Freshman,Resident,14 per week
+S00730,Junior,Resident,14 per week
+S00731,Freshman,Resident,Unlimited
+S00732,Freshman,Resident,Unlimited
+S00733,Freshman,Resident,Unlimited
+S00734,Freshman,Commuter,Dining Dollars Only
+S00735,Freshman,Resident,Unlimited
+S00736,Junior,Resident,Unlimited
+S00737,Freshman,Resident,14 per week
+S00738,Senior,Commuter,Commuter Block 25
+S00739,Freshman,Commuter,Commuter Block 25
+S00740,Sophomore,Resident,14 per week
+S00741,Junior,Resident,Unlimited
+S00742,Freshman,Resident,Unlimited
+S00743,Junior,Commuter,Commuter Block 25
+S00744,Graduate,Commuter,Commuter Block 50
+S00745,Graduate,Commuter,Dining Dollars Only
+S00746,Graduate,Commuter,Commuter Block 50
+S00747,Freshman,Resident,14 per week
+S00748,Freshman,Resident,Unlimited
+S00749,Senior,Resident,14 per week
+S00750,Freshman,Resident,14 per week
+S00751,Junior,Commuter,Commuter Block 25
+S00752,Senior,Commuter,Commuter Block 50
+S00753,Freshman,Resident,10 per week
+S00754,Freshman,Resident,Unlimited
+S00755,Sophomore,Commuter,Commuter Block 25
+S00756,Graduate,Commuter,Commuter Block 25
+S00757,Graduate,Resident,10 per week
+S00758,Freshman,Resident,10 per week
+S00759,Freshman,Resident,Unlimited
+S00760,Freshman,Resident,10 per week
+S00761,Graduate,Commuter,Commuter Block 50
+S00762,Junior,Commuter,Dining Dollars Only
+S00763,Freshman,Resident,10 per week
+S00764,Graduate,Commuter,Commuter Block 25
+S00765,Graduate,Commuter,Commuter Block 25
+S00766,Senior,Resident,14 per week
+S00767,Senior,Commuter,Dining Dollars Only
+S00768,Freshman,Resident,10 per week
+S00769,Sophomore,Resident,Unlimited
+S00770,Senior,Commuter,Commuter Block 25
+S00771,Graduate,Commuter,Commuter Block 25
+S00772,Junior,Resident,14 per week
+S00773,Junior,Commuter,Commuter Block 25
+S00774,Junior,Commuter,Commuter Block 25
+S00775,Graduate,Commuter,Commuter Block 25
+S00776,Graduate,Commuter,Commuter Block 50
+S00777,Sophomore,Commuter,Commuter Block 25
+S00778,Sophomore,Resident,14 per week
+S00779,Junior,Commuter,Commuter Block 50
+S00780,Sophomore,Resident,14 per week
+S00781,Sophomore,Commuter,Dining Dollars Only
+S00782,Freshman,Resident,14 per week
+S00783,Graduate,Commuter,Commuter Block 50
+S00784,Graduate,Commuter,Commuter Block 25
+S00785,Senior,Commuter,Dining Dollars Only
+S00786,Graduate,Commuter,Commuter Block 25
+S00787,Senior,Commuter,Commuter Block 25
+S00788,Sophomore,Commuter,Commuter Block 50
+S00789,Sophomore,Resident,10 per week
+S00790,Sophomore,Resident,14 per week
+S00791,Freshman,Resident,14 per week
+S00792,Freshman,Resident,10 per week
+S00793,Sophomore,Resident,Unlimited
+S00794,Junior,Resident,10 per week
+S00795,Freshman,Resident,10 per week
+S00796,Freshman,Resident,Unlimited
+S00797,Senior,Resident,10 per week
+S00798,Junior,Commuter,Dining Dollars Only
+S00799,Freshman,Resident,10 per week
+S00800,Graduate,Commuter,Commuter Block 50
+S00801,Senior,Commuter,Commuter Block 25
+S00802,Freshman,Resident,10 per week
+S00803,Freshman,Resident,14 per week
+S00804,Freshman,Resident,14 per week
+S00805,Senior,Commuter,Dining Dollars Only
+S00806,Freshman,Resident,14 per week
+S00807,Sophomore,Resident,14 per week
+S00808,Freshman,Resident,Unlimited
+S00809,Freshman,Resident,14 per week
+S00810,Freshman,Resident,Unlimited
+S00811,Freshman,Resident,14 per week
+S00812,Sophomore,Resident,10 per week
+S00813,Sophomore,Resident,14 per week
+S00814,Freshman,Resident,Unlimited
+S00815,Sophomore,Resident,10 per week
+S00816,Freshman,Commuter,Commuter Block 25
+S00817,Sophomore,Commuter,Commuter Block 50
+S00818,Junior,Commuter,Commuter Block 50
+S00819,Senior,Commuter,Dining Dollars Only
+S00820,Freshman,Resident,Unlimited
+S00821,Junior,Commuter,Dining Dollars Only
+S00822,Senior,Commuter,Dining Dollars Only
+S00823,Sophomore,Resident,Unlimited
+S00824,Sophomore,Resident,Unlimited
+S00825,Freshman,Resident,14 per week
+S00826,Senior,Resident,Unlimited
+S00827,Senior,Resident,14 per week
+S00828,Freshman,Resident,10 per week
+S00829,Senior,Commuter,Commuter Block 25
+S00830,Sophomore,Resident,10 per week
+S00831,Graduate,Commuter,Dining Dollars Only
+S00832,Graduate,Commuter,Commuter Block 50
+S00833,Junior,Commuter,Commuter Block 25
+S00834,Freshman,Resident,Unlimited
+S00835,Graduate,Commuter,Commuter Block 25
+S00836,Senior,Commuter,Commuter Block 50
+S00837,Graduate,Resident,10 per week
+S00838,Freshman,Resident,14 per week
+S00839,Senior,Commuter,Commuter Block 25
+S00840,Senior,Commuter,Dining Dollars Only
+S00841,Junior,Resident,14 per week
+S00842,Junior,Commuter,Commuter Block 25
+S00843,Graduate,Resident,10 per week
+S00844,Sophomore,Resident,10 per week
+S00845,Sophomore,Resident,Unlimited
+S00846,Junior,Resident,14 per week
+S00847,Freshman,Resident,14 per week
+S00848,Freshman,Resident,14 per week
+S00849,Freshman,Resident,Unlimited
+S00850,Graduate,Commuter,Dining Dollars Only
+S00851,Freshman,Resident,10 per week
+S00852,Junior,Resident,10 per week
+S00853,Graduate,Commuter,Commuter Block 25
+S00854,Sophomore,Commuter,Commuter Block 50
+S00855,Junior,Resident,10 per week
+S00856,Sophomore,Commuter,Commuter Block 25
+S00857,Sophomore,Commuter,Commuter Block 25
+S00858,Freshman,Resident,14 per week
+S00859,Sophomore,Resident,14 per week
+S00860,Freshman,Resident,14 per week
+S00861,Freshman,Resident,Unlimited
+S00862,Freshman,Resident,Unlimited
+S00863,Junior,Commuter,Commuter Block 50
+S00864,Senior,Resident,14 per week
+S00865,Freshman,Resident,14 per week
+S00866,Freshman,Resident,Unlimited
+S00867,Junior,Resident,Unlimited
+S00868,Sophomore,Resident,14 per week
+S00869,Freshman,Resident,10 per week
+S00870,Junior,Commuter,Commuter Block 50
+S00871,Freshman,Resident,14 per week
+S00872,Freshman,Resident,Unlimited
+S00873,Sophomore,Commuter,Commuter Block 50
+S00874,Senior,Commuter,Commuter Block 50
+S00875,Sophomore,Commuter,Commuter Block 50
+S00876,Freshman,Resident,14 per week
+S00877,Sophomore,Commuter,Dining Dollars Only
+S00878,Sophomore,Resident,14 per week
+S00879,Sophomore,Resident,Unlimited
+S00880,Junior,Resident,Unlimited
+S00881,Freshman,Resident,10 per week
+S00882,Junior,Resident,Unlimited
+S00883,Junior,Commuter,Dining Dollars Only
+S00884,Freshman,Commuter,Dining Dollars Only
+S00885,Sophomore,Resident,14 per week
+S00886,Senior,Commuter,Commuter Block 50
+S00887,Junior,Commuter,Commuter Block 50
+S00888,Freshman,Resident,Unlimited
+S00889,Freshman,Resident,10 per week
+S00890,Freshman,Commuter,Commuter Block 50
+S00891,Sophomore,Commuter,Commuter Block 25
+S00892,Graduate,Commuter,Commuter Block 25
+S00893,Sophomore,Commuter,Commuter Block 25
+S00894,Senior,Resident,14 per week
+S00895,Senior,Resident,10 per week
+S00896,Freshman,Resident,Unlimited
+S00897,Junior,Commuter,Commuter Block 25
+S00898,Freshman,Resident,14 per week
+S00899,Junior,Commuter,Dining Dollars Only
+S00900,Sophomore,Commuter,Dining Dollars Only
+S00901,Freshman,Resident,Unlimited
+S00902,Freshman,Resident,Unlimited
+S00903,Sophomore,Resident,14 per week
+S00904,Graduate,Commuter,Commuter Block 50
+S00905,Freshman,Resident,14 per week
+S00906,Sophomore,Resident,Unlimited
+S00907,Graduate,Commuter,Dining Dollars Only
+S00908,Sophomore,Resident,Unlimited
+S00909,Graduate,Commuter,Commuter Block 25
+S00910,Senior,Commuter,Dining Dollars Only
+S00911,Freshman,Resident,10 per week
+S00912,Freshman,Resident,Unlimited
+S00913,Sophomore,Resident,14 per week
+S00914,Senior,Commuter,Dining Dollars Only
+S00915,Graduate,Commuter,Commuter Block 50
+S00916,Graduate,Commuter,Commuter Block 25
+S00917,Sophomore,Commuter,Commuter Block 25
+S00918,Freshman,Resident,Unlimited
+S00919,Senior,Resident,Unlimited
+S00920,Senior,Resident,14 per week
+S00921,Junior,Commuter,Dining Dollars Only
+S00922,Senior,Commuter,Commuter Block 50
+S00923,Freshman,Resident,14 per week
+S00924,Sophomore,Resident,10 per week
+S00925,Junior,Commuter,Commuter Block 50
+S00926,Sophomore,Resident,Unlimited
+S00927,Senior,Resident,14 per week
+S00928,Junior,Resident,14 per week
+S00929,Sophomore,Resident,14 per week
+S00930,Freshman,Resident,14 per week
+S00931,Freshman,Commuter,Commuter Block 50
+S00932,Freshman,Resident,Unlimited
+S00933,Sophomore,Commuter,Commuter Block 50
+S00934,Junior,Resident,Unlimited
+S00935,Sophomore,Resident,10 per week
+S00936,Sophomore,Resident,14 per week
+S00937,Graduate,Resident,14 per week
+S00938,Sophomore,Resident,10 per week
+S00939,Sophomore,Resident,Unlimited
+S00940,Freshman,Resident,Unlimited
+S00941,Junior,Resident,14 per week
+S00942,Senior,Commuter,Dining Dollars Only
+S00943,Senior,Commuter,Commuter Block 25
+S00944,Freshman,Commuter,Commuter Block 50
+S00945,Senior,Commuter,Commuter Block 25
+S00946,Sophomore,Resident,Unlimited
+S00947,Freshman,Resident,14 per week
+S00948,Senior,Commuter,Dining Dollars Only
+S00949,Junior,Commuter,Commuter Block 25
+S00950,Freshman,Resident,10 per week
+S00951,Freshman,Resident,Unlimited
+S00952,Sophomore,Resident,14 per week
+S00953,Sophomore,Commuter,Commuter Block 50
+S00954,Graduate,Resident,Unlimited
+S00955,Junior,Commuter,Commuter Block 25
+S00956,Senior,Commuter,Commuter Block 25
+S00957,Sophomore,Resident,14 per week
+S00958,Senior,Resident,10 per week
+S00959,Junior,Commuter,Dining Dollars Only
+S00960,Junior,Commuter,Dining Dollars Only
+S00961,Freshman,Commuter,Commuter Block 50
+S00962,Graduate,Commuter,Commuter Block 50
+S00963,Junior,Resident,14 per week
+S00964,Freshman,Resident,14 per week
+S00965,Junior,Commuter,Dining Dollars Only
+S00966,Sophomore,Resident,14 per week
+S00967,Junior,Resident,Unlimited
+S00968,Senior,Commuter,Commuter Block 25
+S00969,Freshman,Resident,10 per week
+S00970,Sophomore,Resident,10 per week
+S00971,Junior,Commuter,Dining Dollars Only
+S00972,Sophomore,Resident,14 per week
+S00973,Sophomore,Resident,Unlimited
+S00974,Graduate,Resident,10 per week
+S00975,Graduate,Commuter,Commuter Block 25
+S00976,Junior,Commuter,Dining Dollars Only
+S00977,Graduate,Commuter,Commuter Block 25
+S00978,Junior,Resident,14 per week
+S00979,Junior,Commuter,Commuter Block 50
+S00980,Sophomore,Resident,14 per week
+S00981,Freshman,Resident,10 per week
+S00982,Junior,Commuter,Commuter Block 50
+S00983,Sophomore,Resident,14 per week
+S00984,Junior,Commuter,Commuter Block 25
+S00985,Senior,Resident,14 per week
+S00986,Graduate,Resident,14 per week
+S00987,Sophomore,Resident,10 per week
+S00988,Freshman,Resident,14 per week
+S00989,Sophomore,Commuter,Commuter Block 25
+S00990,Freshman,Commuter,Commuter Block 50
+S00991,Senior,Commuter,Commuter Block 25
+S00992,Freshman,Resident,Unlimited
+S00993,Freshman,Resident,14 per week
+S00994,Freshman,Resident,14 per week
+S00995,Graduate,Commuter,Commuter Block 50
+S00996,Freshman,Resident,14 per week
+S00997,Sophomore,Resident,Unlimited
+S00998,Sophomore,Resident,Unlimited
+S00999,Freshman,Resident,10 per week
+S01000,Freshman,Resident,Unlimited
+S01001,Graduate,Resident,Unlimited
+S01002,Sophomore,Resident,14 per week
+S01003,Graduate,Commuter,Commuter Block 25
+S01004,Sophomore,Resident,10 per week
+S01005,Freshman,Resident,14 per week
+S01006,Freshman,Resident,Unlimited
+S01007,Freshman,Commuter,Dining Dollars Only
+S01008,Graduate,Commuter,Commuter Block 50
+S01009,Freshman,Resident,10 per week
+S01010,Graduate,Commuter,Dining Dollars Only
+S01011,Sophomore,Resident,10 per week
+S01012,Freshman,Resident,14 per week
+S01013,Sophomore,Resident,14 per week
+S01014,Freshman,Resident,14 per week
+S01015,Junior,Commuter,Commuter Block 25
+S01016,Graduate,Commuter,Dining Dollars Only
+S01017,Junior,Commuter,Dining Dollars Only
+S01018,Senior,Resident,14 per week
+S01019,Sophomore,Resident,Unlimited
+S01020,Senior,Commuter,Commuter Block 25
+S01021,Freshman,Resident,14 per week
+S01022,Sophomore,Resident,Unlimited
+S01023,Freshman,Resident,10 per week
+S01024,Freshman,Resident,14 per week
+S01025,Senior,Commuter,Commuter Block 25
+S01026,Junior,Resident,10 per week
+S01027,Junior,Commuter,Commuter Block 25
+S01028,Senior,Commuter,Commuter Block 50
+S01029,Junior,Commuter,Commuter Block 25
+S01030,Freshman,Resident,14 per week
+S01031,Junior,Resident,14 per week
+S01032,Freshman,Resident,Unlimited
+S01033,Sophomore,Resident,Unlimited
+S01034,Sophomore,Resident,14 per week
+S01035,Freshman,Resident,Unlimited
+S01036,Senior,Commuter,Commuter Block 50
+S01037,Sophomore,Commuter,Commuter Block 25
+S01038,Senior,Commuter,Commuter Block 25
+S01039,Freshman,Resident,14 per week
+S01040,Sophomore,Resident,Unlimited
+S01041,Sophomore,Resident,14 per week
+S01042,Sophomore,Resident,Unlimited
+S01043,Junior,Resident,10 per week
+S01044,Sophomore,Commuter,Dining Dollars Only
+S01045,Sophomore,Resident,14 per week
+S01046,Senior,Commuter,Commuter Block 50
+S01047,Junior,Resident,Unlimited
+S01048,Freshman,Resident,14 per week
+S01049,Freshman,Resident,14 per week
+S01050,Senior,Resident,14 per week
+S01051,Junior,Resident,Unlimited
+S01052,Freshman,Resident,14 per week
+S01053,Graduate,Resident,14 per week
+S01054,Sophomore,Resident,10 per week
+S01055,Freshman,Commuter,Commuter Block 25
+S01056,Freshman,Resident,14 per week
+S01057,Freshman,Resident,Unlimited
+S01058,Freshman,Resident,14 per week
+S01059,Senior,Commuter,Commuter Block 25
+S01060,Sophomore,Commuter,Commuter Block 25
+S01061,Freshman,Resident,14 per week
+S01062,Graduate,Commuter,Commuter Block 50
+S01063,Junior,Commuter,Dining Dollars Only
+S01064,Junior,Commuter,Dining Dollars Only
+S01065,Junior,Commuter,Commuter Block 25
+S01066,Freshman,Resident,14 per week
+S01067,Sophomore,Resident,14 per week
+S01068,Senior,Commuter,Dining Dollars Only
+S01069,Sophomore,Resident,Unlimited
+S01070,Graduate,Commuter,Commuter Block 25
+S01071,Freshman,Resident,10 per week
+S01072,Sophomore,Resident,Unlimited
+S01073,Senior,Commuter,Commuter Block 25
+S01074,Senior,Resident,Unlimited
+S01075,Freshman,Resident,Unlimited
+S01076,Freshman,Resident,14 per week
+S01077,Sophomore,Resident,14 per week
+S01078,Freshman,Commuter,Commuter Block 50
+S01079,Sophomore,Resident,10 per week
+S01080,Freshman,Resident,14 per week
+S01081,Sophomore,Resident,Unlimited
+S01082,Junior,Commuter,Commuter Block 25
+S01083,Freshman,Resident,14 per week
+S01084,Freshman,Resident,14 per week
+S01085,Freshman,Resident,Unlimited
+S01086,Graduate,Commuter,Commuter Block 25
+S01087,Freshman,Resident,Unlimited
+S01088,Sophomore,Resident,Unlimited
+S01089,Freshman,Resident,Unlimited
+S01090,Senior,Commuter,Commuter Block 50
+S01091,Freshman,Resident,10 per week
+S01092,Freshman,Resident,Unlimited
+S01093,Junior,Commuter,Dining Dollars Only
+S01094,Freshman,Resident,14 per week
+S01095,Senior,Resident,Unlimited
+S01096,Senior,Commuter,Commuter Block 25
+S01097,Senior,Resident,Unlimited
+S01098,Senior,Commuter,Commuter Block 25
+S01099,Sophomore,Resident,10 per week
+S01100,Freshman,Resident,Unlimited
+S01101,Junior,Commuter,Commuter Block 25
+S01102,Freshman,Commuter,Commuter Block 50
+S01103,Graduate,Commuter,Commuter Block 25
+S01104,Freshman,Resident,10 per week
+S01105,Graduate,Commuter,Dining Dollars Only
+S01106,Freshman,Resident,14 per week
+S01107,Senior,Commuter,Commuter Block 50
+S01108,Senior,Resident,14 per week
+S01109,Sophomore,Resident,Unlimited
+S01110,Freshman,Resident,14 per week
+S01111,Sophomore,Commuter,Dining Dollars Only
+S01112,Freshman,Resident,10 per week
+S01113,Junior,Commuter,Commuter Block 50
+S01114,Graduate,Resident,10 per week
+S01115,Graduate,Resident,14 per week
+S01116,Sophomore,Resident,14 per week
+S01117,Junior,Resident,14 per week
+S01118,Junior,Commuter,Commuter Block 25
+S01119,Junior,Commuter,Dining Dollars Only
+S01120,Sophomore,Resident,Unlimited
+S01121,Freshman,Resident,14 per week
+S01122,Junior,Resident,10 per week
+S01123,Junior,Resident,Unlimited
+S01124,Senior,Commuter,Commuter Block 50
+S01125,Sophomore,Resident,14 per week
+S01126,Junior,Commuter,Commuter Block 25
+S01127,Sophomore,Resident,10 per week
+S01128,Graduate,Commuter,Commuter Block 50
+S01129,Senior,Commuter,Commuter Block 25
+S01130,Junior,Commuter,Commuter Block 50
+S01131,Sophomore,Resident,Unlimited
+S01132,Graduate,Commuter,Commuter Block 25
+S01133,Junior,Resident,Unlimited
+S01134,Freshman,Resident,Unlimited
+S01135,Sophomore,Resident,14 per week
+S01136,Senior,Commuter,Commuter Block 25
+S01137,Sophomore,Resident,14 per week
+S01138,Freshman,Resident,14 per week
+S01139,Junior,Commuter,Dining Dollars Only
+S01140,Junior,Resident,10 per week
+S01141,Senior,Resident,14 per week
+S01142,Sophomore,Resident,14 per week
+S01143,Freshman,Resident,Unlimited
+S01144,Junior,Commuter,Commuter Block 25
+S01145,Freshman,Resident,10 per week
+S01146,Junior,Commuter,Commuter Block 50
+S01147,Freshman,Resident,10 per week
+S01148,Junior,Commuter,Dining Dollars Only
+S01149,Junior,Commuter,Commuter Block 50
+S01150,Sophomore,Commuter,Commuter Block 25
+S01151,Freshman,Resident,10 per week
+S01152,Junior,Commuter,Dining Dollars Only
+S01153,Freshman,Resident,Unlimited
+S01154,Sophomore,Commuter,Commuter Block 25
+S01155,Freshman,Resident,10 per week
+S01156,Freshman,Resident,10 per week
+S01157,Junior,Commuter,Commuter Block 50
+S01158,Sophomore,Resident,14 per week
+S01159,Freshman,Resident,Unlimited
+S01160,Sophomore,Resident,Unlimited
+S01161,Sophomore,Resident,14 per week
+S01162,Junior,Commuter,Dining Dollars Only
+S01163,Senior,Resident,14 per week
+S01164,Freshman,Resident,14 per week
+S01165,Senior,Commuter,Commuter Block 25
+S01166,Graduate,Commuter,Commuter Block 25
+S01167,Graduate,Commuter,Dining Dollars Only
+S01168,Junior,Commuter,Commuter Block 25
+S01169,Junior,Commuter,Dining Dollars Only
+S01170,Senior,Resident,Unlimited
+S01171,Freshman,Resident,Unlimited
+S01172,Freshman,Resident,Unlimited
+S01173,Junior,Resident,10 per week
+S01174,Junior,Commuter,Commuter Block 50
+S01175,Freshman,Resident,Unlimited
+S01176,Sophomore,Commuter,Commuter Block 25
+S01177,Junior,Commuter,Commuter Block 25
+S01178,Senior,Resident,14 per week
+S01179,Senior,Commuter,Commuter Block 25
+S01180,Freshman,Resident,14 per week
+S01181,Freshman,Resident,Unlimited
+S01182,Junior,Resident,Unlimited
+S01183,Junior,Commuter,Dining Dollars Only
+S01184,Junior,Commuter,Commuter Block 25
+S01185,Sophomore,Resident,Unlimited
+S01186,Senior,Resident,Unlimited
+S01187,Freshman,Resident,10 per week
+S01188,Junior,Resident,Unlimited
+S01189,Sophomore,Commuter,Commuter Block 25
+S01190,Senior,Commuter,Dining Dollars Only
+S01191,Sophomore,Resident,14 per week
+S01192,Sophomore,Commuter,Dining Dollars Only
+S01193,Freshman,Resident,10 per week
+S01194,Freshman,Resident,14 per week
+S01195,Freshman,Resident,14 per week
+S01196,Freshman,Resident,14 per week
+S01197,Junior,Resident,14 per week
+S01198,Sophomore,Resident,10 per week
+S01199,Sophomore,Resident,Unlimited
+S01200,Freshman,Resident,10 per week
+S01201,Graduate,Commuter,Commuter Block 25
+S01202,Senior,Resident,Unlimited
+S01203,Freshman,Resident,10 per week
+S01204,Freshman,Commuter,Commuter Block 25
+S01205,Sophomore,Resident,Unlimited
+S01206,Sophomore,Commuter,Dining Dollars Only
+S01207,Sophomore,Resident,Unlimited
+S01208,Junior,Commuter,Commuter Block 25
+S01209,Graduate,Commuter,Commuter Block 25
+S01210,Junior,Resident,Unlimited
+S01211,Freshman,Resident,Unlimited
+S01212,Sophomore,Commuter,Commuter Block 25
+S01213,Sophomore,Commuter,Dining Dollars Only
+S01214,Junior,Resident,14 per week
+S01215,Freshman,Resident,Unlimited
+S01216,Freshman,Resident,14 per week
+S01217,Junior,Resident,Unlimited
+S01218,Sophomore,Resident,10 per week
+S01219,Junior,Commuter,Commuter Block 50
+S01220,Senior,Commuter,Commuter Block 25
+S01221,Sophomore,Commuter,Commuter Block 25
+S01222,Senior,Resident,14 per week
+S01223,Graduate,Commuter,Dining Dollars Only
+S01224,Junior,Resident,10 per week
+S01225,Junior,Resident,14 per week
+S01226,Junior,Resident,Unlimited
+S01227,Freshman,Resident,14 per week
+S01228,Senior,Commuter,Commuter Block 50
+S01229,Junior,Resident,Unlimited
+S01230,Freshman,Resident,10 per week
+S01231,Sophomore,Resident,10 per week
+S01232,Graduate,Commuter,Dining Dollars Only
+S01233,Sophomore,Resident,Unlimited
+S01234,Junior,Commuter,Commuter Block 25
+S01235,Senior,Resident,14 per week
+S01236,Freshman,Commuter,Commuter Block 25
+S01237,Graduate,Commuter,Commuter Block 25
+S01238,Junior,Resident,10 per week
+S01239,Graduate,Commuter,Commuter Block 50
+S01240,Junior,Resident,Unlimited
+S01241,Senior,Commuter,Commuter Block 25
+S01242,Junior,Commuter,Dining Dollars Only
+S01243,Graduate,Commuter,Commuter Block 25
+S01244,Junior,Commuter,Commuter Block 25
+S01245,Sophomore,Resident,10 per week
+S01246,Senior,Resident,10 per week
+S01247,Senior,Commuter,Commuter Block 50
+S01248,Sophomore,Resident,10 per week
+S01249,Senior,Resident,14 per week
+S01250,Senior,Resident,14 per week
+S01251,Senior,Commuter,Commuter Block 50
+S01252,Junior,Resident,Unlimited
+S01253,Sophomore,Resident,Unlimited
+S01254,Graduate,Commuter,Commuter Block 50
+S01255,Senior,Commuter,Commuter Block 50
+S01256,Graduate,Commuter,Commuter Block 50
+S01257,Sophomore,Commuter,Commuter Block 25
+S01258,Freshman,Resident,Unlimited
+S01259,Junior,Resident,14 per week
+S01260,Junior,Resident,14 per week
+S01261,Freshman,Resident,10 per week
+S01262,Sophomore,Resident,Unlimited
+S01263,Freshman,Resident,Unlimited
+S01264,Senior,Resident,Unlimited
+S01265,Graduate,Resident,10 per week
+S01266,Sophomore,Commuter,Dining Dollars Only
+S01267,Senior,Commuter,Commuter Block 25
+S01268,Graduate,Commuter,Commuter Block 50
+S01269,Freshman,Resident,Unlimited
+S01270,Freshman,Resident,Unlimited
+S01271,Sophomore,Resident,14 per week
+S01272,Freshman,Resident,Unlimited
+S01273,Junior,Commuter,Dining Dollars Only
+S01274,Graduate,Resident,14 per week
+S01275,Freshman,Resident,Unlimited
+S01276,Freshman,Resident,14 per week
+S01277,Sophomore,Resident,Unlimited
+S01278,Freshman,Resident,14 per week
+S01279,Junior,Commuter,Dining Dollars Only
+S01280,Graduate,Resident,14 per week
+S01281,Senior,Resident,14 per week
+S01282,Junior,Resident,14 per week
+S01283,Graduate,Commuter,Commuter Block 25
+S01284,Freshman,Resident,14 per week
+S01285,Junior,Commuter,Commuter Block 25
+S01286,Sophomore,Resident,10 per week
+S01287,Sophomore,Commuter,Commuter Block 50
+S01288,Senior,Resident,Unlimited
+S01289,Sophomore,Commuter,Commuter Block 25
+S01290,Sophomore,Resident,Unlimited
+S01291,Senior,Commuter,Commuter Block 50
+S01292,Junior,Resident,14 per week
+S01293,Sophomore,Resident,14 per week
+S01294,Freshman,Resident,10 per week
+S01295,Freshman,Resident,14 per week
+S01296,Junior,Commuter,Dining Dollars Only
+S01297,Senior,Resident,10 per week
+S01298,Sophomore,Commuter,Commuter Block 50
+S01299,Sophomore,Resident,Unlimited
+S01300,Sophomore,Resident,Unlimited
+S01301,Sophomore,Resident,14 per week
+S01302,Junior,Commuter,Commuter Block 25
+S01303,Junior,Commuter,Commuter Block 25
+S01304,Graduate,Resident,14 per week
+S01305,Sophomore,Commuter,Dining Dollars Only
+S01306,Graduate,Commuter,Commuter Block 25
+S01307,Freshman,Resident,10 per week
+S01308,Sophomore,Commuter,Commuter Block 25
+S01309,Junior,Resident,Unlimited
+S01310,Freshman,Resident,Unlimited
+S01311,Sophomore,Resident,Unlimited
+S01312,Sophomore,Resident,Unlimited
+S01313,Sophomore,Commuter,Dining Dollars Only
+S01314,Junior,Resident,14 per week
+S01315,Sophomore,Resident,Unlimited
+S01316,Sophomore,Resident,Unlimited
+S01317,Sophomore,Commuter,Commuter Block 50
+S01318,Freshman,Resident,14 per week
+S01319,Freshman,Resident,14 per week
+S01320,Freshman,Commuter,Commuter Block 25
+S01321,Sophomore,Commuter,Dining Dollars Only
+S01322,Junior,Resident,10 per week
+S01323,Senior,Resident,14 per week
+S01324,Freshman,Resident,Unlimited
+S01325,Freshman,Resident,14 per week
+S01326,Graduate,Resident,14 per week
+S01327,Senior,Resident,Unlimited
+S01328,Sophomore,Resident,14 per week
+S01329,Freshman,Commuter,Commuter Block 25
+S01330,Sophomore,Resident,14 per week
+S01331,Sophomore,Commuter,Commuter Block 25
+S01332,Senior,Resident,10 per week
+S01333,Graduate,Commuter,Commuter Block 50
+S01334,Sophomore,Resident,14 per week
+S01335,Senior,Resident,10 per week
+S01336,Sophomore,Resident,14 per week
+S01337,Sophomore,Resident,Unlimited
+S01338,Freshman,Resident,14 per week
+S01339,Senior,Commuter,Commuter Block 25
+S01340,Graduate,Commuter,Commuter Block 50
+S01341,Senior,Resident,14 per week
+S01342,Sophomore,Resident,10 per week
+S01343,Freshman,Resident,10 per week
+S01344,Junior,Resident,14 per week
+S01345,Sophomore,Resident,14 per week
+S01346,Senior,Resident,10 per week
+S01347,Junior,Commuter,Dining Dollars Only
+S01348,Graduate,Resident,14 per week
+S01349,Junior,Resident,Unlimited
+S01350,Senior,Commuter,Dining Dollars Only
+S01351,Senior,Resident,Unlimited
+S01352,Freshman,Resident,Unlimited
+S01353,Freshman,Resident,14 per week
+S01354,Sophomore,Resident,Unlimited
+S01355,Junior,Commuter,Commuter Block 25
+S01356,Senior,Resident,10 per week
+S01357,Sophomore,Resident,14 per week
+S01358,Freshman,Resident,14 per week
+S01359,Freshman,Commuter,Commuter Block 25
+S01360,Senior,Commuter,Dining Dollars Only
+S01361,Sophomore,Resident,14 per week
+S01362,Senior,Commuter,Commuter Block 25
+S01363,Freshman,Resident,Unlimited
+S01364,Junior,Commuter,Dining Dollars Only
+S01365,Freshman,Resident,Unlimited
+S01366,Sophomore,Commuter,Commuter Block 25
+S01367,Freshman,Commuter,Commuter Block 25
+S01368,Senior,Resident,Unlimited
+S01369,Sophomore,Resident,Unlimited
+S01370,Graduate,Resident,Unlimited
+S01371,Sophomore,Resident,10 per week
+S01372,Freshman,Commuter,Commuter Block 50
+S01373,Freshman,Resident,10 per week
+S01374,Sophomore,Resident,Unlimited
+S01375,Freshman,Resident,10 per week
+S01376,Senior,Resident,Unlimited
+S01377,Sophomore,Resident,Unlimited
+S01378,Sophomore,Resident,10 per week
+S01379,Freshman,Resident,10 per week
+S01380,Senior,Resident,14 per week
+S01381,Sophomore,Commuter,Commuter Block 50
+S01382,Graduate,Commuter,Commuter Block 50
+S01383,Graduate,Commuter,Dining Dollars Only
+S01384,Sophomore,Resident,10 per week
+S01385,Sophomore,Resident,Unlimited
+S01386,Freshman,Resident,10 per week
+S01387,Sophomore,Commuter,Commuter Block 25
+S01388,Junior,Commuter,Commuter Block 25
+S01389,Sophomore,Resident,Unlimited
+S01390,Senior,Commuter,Commuter Block 25
+S01391,Senior,Resident,14 per week
+S01392,Senior,Resident,Unlimited
+S01393,Sophomore,Resident,Unlimited
+S01394,Freshman,Resident,10 per week
+S01395,Freshman,Commuter,Commuter Block 50
+S01396,Senior,Resident,10 per week
+S01397,Junior,Resident,14 per week
+S01398,Sophomore,Commuter,Dining Dollars Only
+S01399,Sophomore,Resident,14 per week
+S01400,Senior,Commuter,Dining Dollars Only
+S01401,Graduate,Commuter,Dining Dollars Only
+S01402,Freshman,Resident,Unlimited
+S01403,Graduate,Commuter,Commuter Block 25
+S01404,Freshman,Resident,14 per week
+S01405,Freshman,Resident,Unlimited
+S01406,Junior,Resident,14 per week
+S01407,Freshman,Resident,10 per week
+S01408,Senior,Commuter,Commuter Block 25
+S01409,Graduate,Resident,10 per week
+S01410,Junior,Resident,14 per week
+S01411,Freshman,Commuter,Commuter Block 50
+S01412,Sophomore,Commuter,Commuter Block 50
+S01413,Junior,Commuter,Commuter Block 50
+S01414,Freshman,Resident,14 per week
+S01415,Sophomore,Resident,Unlimited
+S01416,Graduate,Commuter,Commuter Block 25
+S01417,Freshman,Resident,14 per week
+S01418,Sophomore,Commuter,Commuter Block 50
+S01419,Senior,Commuter,Dining Dollars Only
+S01420,Freshman,Resident,10 per week
+S01421,Graduate,Resident,14 per week
+S01422,Graduate,Commuter,Dining Dollars Only
+S01423,Graduate,Commuter,Dining Dollars Only
+S01424,Sophomore,Commuter,Commuter Block 50
+S01425,Sophomore,Resident,14 per week
+S01426,Graduate,Resident,10 per week
+S01427,Freshman,Commuter,Dining Dollars Only
+S01428,Graduate,Commuter,Commuter Block 25
+S01429,Junior,Resident,14 per week
+S01430,Senior,Commuter,Commuter Block 50
+S01431,Freshman,Resident,Unlimited
+S01432,Freshman,Resident,14 per week
+S01433,Sophomore,Commuter,Commuter Block 25
+S01434,Graduate,Resident,Unlimited
+S01435,Sophomore,Resident,Unlimited
+S01436,Freshman,Resident,Unlimited
+S01437,Sophomore,Resident,Unlimited
+S01438,Sophomore,Commuter,Commuter Block 25
+S01439,Senior,Resident,Unlimited
+S01440,Junior,Resident,Unlimited
+S01441,Graduate,Commuter,Commuter Block 50
+S01442,Senior,Resident,10 per week
+S01443,Sophomore,Commuter,Dining Dollars Only
+S01444,Junior,Commuter,Commuter Block 25
+S01445,Freshman,Resident,14 per week
+S01446,Sophomore,Commuter,Commuter Block 50
+S01447,Junior,Resident,Unlimited
+S01448,Sophomore,Commuter,Dining Dollars Only
+S01449,Senior,Commuter,Commuter Block 50
+S01450,Freshman,Resident,Unlimited
+S01451,Senior,Commuter,Dining Dollars Only
+S01452,Sophomore,Commuter,Dining Dollars Only
+S01453,Sophomore,Commuter,Dining Dollars Only
+S01454,Freshman,Resident,14 per week
+S01455,Junior,Commuter,Commuter Block 25
+S01456,Sophomore,Commuter,Dining Dollars Only
+S01457,Freshman,Resident,14 per week
+S01458,Senior,Commuter,Commuter Block 25
+S01459,Graduate,Commuter,Commuter Block 25
+S01460,Freshman,Resident,14 per week
+S01461,Junior,Commuter,Dining Dollars Only
+S01462,Graduate,Commuter,Dining Dollars Only
+S01463,Sophomore,Commuter,Dining Dollars Only
+S01464,Freshman,Resident,14 per week
+S01465,Graduate,Commuter,Commuter Block 25
+S01466,Sophomore,Resident,10 per week
+S01467,Senior,Resident,14 per week
+S01468,Sophomore,Commuter,Dining Dollars Only
+S01469,Freshman,Resident,Unlimited
+S01470,Freshman,Resident,14 per week
+S01471,Freshman,Resident,Unlimited
+S01472,Graduate,Commuter,Commuter Block 50
+S01473,Sophomore,Resident,Unlimited
+S01474,Junior,Resident,10 per week
+S01475,Freshman,Resident,10 per week
+S01476,Freshman,Resident,14 per week
+S01477,Freshman,Resident,14 per week
+S01478,Sophomore,Resident,Unlimited
+S01479,Freshman,Resident,14 per week
+S01480,Junior,Commuter,Commuter Block 25
+S01481,Sophomore,Resident,14 per week
+S01482,Sophomore,Resident,14 per week
+S01483,Graduate,Commuter,Commuter Block 50
+S01484,Freshman,Resident,14 per week
+S01485,Sophomore,Resident,10 per week
+S01486,Graduate,Resident,10 per week
+S01487,Sophomore,Resident,10 per week
+S01488,Sophomore,Resident,10 per week
+S01489,Sophomore,Commuter,Dining Dollars Only
+S01490,Junior,Resident,14 per week
+S01491,Freshman,Resident,14 per week
+S01492,Senior,Resident,14 per week
+S01493,Senior,Commuter,Dining Dollars Only
+S01494,Junior,Commuter,Commuter Block 25
+S01495,Graduate,Commuter,Commuter Block 25
+S01496,Graduate,Resident,14 per week
+S01497,Freshman,Resident,Unlimited
+S01498,Graduate,Commuter,Dining Dollars Only
+S01499,Senior,Resident,14 per week
+S01500,Sophomore,Commuter,Dining Dollars Only
+S01501,Junior,Resident,Unlimited
+S01502,Graduate,Commuter,Commuter Block 50
+S01503,Junior,Resident,10 per week
+S01504,Sophomore,Commuter,Commuter Block 25
+S01505,Sophomore,Resident,Unlimited
+S01506,Junior,Commuter,Commuter Block 25
+S01507,Graduate,Commuter,Commuter Block 50
+S01508,Sophomore,Resident,10 per week
+S01509,Sophomore,Commuter,Dining Dollars Only
+S01510,Sophomore,Commuter,Commuter Block 50
+S01511,Junior,Resident,14 per week
+S01512,Junior,Resident,10 per week
+S01513,Sophomore,Resident,10 per week
+S01514,Senior,Commuter,Commuter Block 25
+S01515,Junior,Commuter,Commuter Block 50
+S01516,Freshman,Resident,Unlimited
+S01517,Sophomore,Resident,14 per week
+S01518,Freshman,Resident,14 per week
+S01519,Senior,Resident,Unlimited
+S01520,Junior,Resident,Unlimited
+S01521,Graduate,Resident,10 per week
+S01522,Freshman,Resident,Unlimited
+S01523,Junior,Resident,Unlimited
+S01524,Sophomore,Resident,14 per week
+S01525,Graduate,Resident,14 per week
+S01526,Graduate,Commuter,Commuter Block 25
+S01527,Senior,Resident,14 per week
+S01528,Freshman,Resident,14 per week
+S01529,Sophomore,Commuter,Commuter Block 50
+S01530,Sophomore,Resident,Unlimited
+S01531,Senior,Resident,10 per week
+S01532,Senior,Commuter,Commuter Block 25
+S01533,Freshman,Resident,10 per week
+S01534,Graduate,Commuter,Commuter Block 25
+S01535,Graduate,Commuter,Commuter Block 25
+S01536,Sophomore,Resident,Unlimited
+S01537,Freshman,Resident,10 per week
+S01538,Freshman,Commuter,Dining Dollars Only
+S01539,Sophomore,Commuter,Commuter Block 50
+S01540,Sophomore,Resident,10 per week
+S01541,Freshman,Commuter,Commuter Block 50
+S01542,Sophomore,Commuter,Commuter Block 50
+S01543,Sophomore,Resident,10 per week
+S01544,Sophomore,Resident,Unlimited
+S01545,Sophomore,Commuter,Commuter Block 25
+S01546,Graduate,Commuter,Commuter Block 50
+S01547,Sophomore,Resident,Unlimited
+S01548,Senior,Resident,10 per week
+S01549,Freshman,Resident,Unlimited
+S01550,Junior,Commuter,Dining Dollars Only
+S01551,Freshman,Resident,Unlimited
+S01552,Junior,Resident,14 per week
+S01553,Freshman,Commuter,Commuter Block 25
+S01554,Sophomore,Commuter,Dining Dollars Only
+S01555,Senior,Resident,14 per week
+S01556,Sophomore,Resident,14 per week
+S01557,Senior,Commuter,Commuter Block 50
+S01558,Freshman,Commuter,Commuter Block 50
+S01559,Senior,Commuter,Commuter Block 50
+S01560,Sophomore,Commuter,Commuter Block 25
+S01561,Freshman,Resident,14 per week
+S01562,Graduate,Commuter,Commuter Block 50
+S01563,Senior,Commuter,Commuter Block 25
+S01564,Freshman,Resident,14 per week
+S01565,Freshman,Resident,14 per week
+S01566,Senior,Commuter,Commuter Block 50
+S01567,Freshman,Resident,10 per week
+S01568,Freshman,Resident,Unlimited
+S01569,Junior,Resident,Unlimited
+S01570,Graduate,Commuter,Dining Dollars Only
+S01571,Junior,Commuter,Commuter Block 50
+S01572,Sophomore,Resident,14 per week
+S01573,Sophomore,Resident,14 per week
+S01574,Freshman,Resident,Unlimited
+S01575,Graduate,Commuter,Commuter Block 50
+S01576,Senior,Commuter,Dining Dollars Only
+S01577,Sophomore,Resident,14 per week
+S01578,Senior,Commuter,Dining Dollars Only
+S01579,Junior,Commuter,Commuter Block 50
+S01580,Sophomore,Resident,14 per week
+S01581,Freshman,Resident,Unlimited
+S01582,Graduate,Commuter,Dining Dollars Only
+S01583,Junior,Commuter,Commuter Block 25
+S01584,Sophomore,Resident,Unlimited
+S01585,Freshman,Resident,14 per week
+S01586,Senior,Commuter,Commuter Block 50
+S01587,Sophomore,Resident,10 per week
+S01588,Sophomore,Resident,10 per week
+S01589,Freshman,Resident,10 per week
+S01590,Junior,Resident,14 per week
+S01591,Graduate,Commuter,Dining Dollars Only
+S01592,Sophomore,Resident,Unlimited
+S01593,Junior,Resident,Unlimited
+S01594,Senior,Resident,Unlimited
+S01595,Senior,Commuter,Commuter Block 50
+S01596,Sophomore,Resident,Unlimited
+S01597,Freshman,Resident,14 per week
+S01598,Freshman,Resident,14 per week
+S01599,Senior,Commuter,Commuter Block 50
+S01600,Graduate,Commuter,Dining Dollars Only
+S01601,Sophomore,Resident,Unlimited
+S01602,Freshman,Resident,10 per week
+S01603,Graduate,Commuter,Commuter Block 50
+S01604,Freshman,Resident,10 per week
+S01605,Junior,Commuter,Dining Dollars Only
+S01606,Freshman,Resident,Unlimited
+S01607,Junior,Commuter,Dining Dollars Only
+S01608,Sophomore,Resident,10 per week
+S01609,Sophomore,Resident,14 per week
+S01610,Graduate,Commuter,Commuter Block 50
+S01611,Graduate,Commuter,Commuter Block 50
+S01612,Freshman,Resident,10 per week
+S01613,Freshman,Resident,10 per week
+S01614,Junior,Commuter,Commuter Block 25
+S01615,Freshman,Resident,14 per week
+S01616,Sophomore,Resident,10 per week
+S01617,Sophomore,Commuter,Commuter Block 50
+S01618,Graduate,Commuter,Dining Dollars Only
+S01619,Freshman,Resident,14 per week
+S01620,Freshman,Commuter,Commuter Block 50
+S01621,Graduate,Commuter,Dining Dollars Only
+S01622,Senior,Resident,14 per week
+S01623,Junior,Resident,14 per week
+S01624,Graduate,Commuter,Dining Dollars Only
+S01625,Graduate,Commuter,Commuter Block 25
+S01626,Junior,Commuter,Commuter Block 25
+S01627,Freshman,Resident,14 per week
+S01628,Senior,Commuter,Dining Dollars Only
+S01629,Senior,Resident,10 per week
+S01630,Junior,Resident,Unlimited
+S01631,Graduate,Commuter,Dining Dollars Only
+S01632,Senior,Resident,Unlimited
+S01633,Junior,Resident,Unlimited
+S01634,Sophomore,Resident,10 per week
+S01635,Junior,Commuter,Dining Dollars Only
+S01636,Freshman,Resident,Unlimited
+S01637,Freshman,Resident,Unlimited
+S01638,Freshman,Resident,10 per week
+S01639,Freshman,Resident,Unlimited
+S01640,Freshman,Resident,Unlimited
+S01641,Graduate,Commuter,Dining Dollars Only
+S01642,Junior,Commuter,Commuter Block 25
+S01643,Freshman,Resident,10 per week
+S01644,Freshman,Resident,14 per week
+S01645,Graduate,Commuter,Commuter Block 25
+S01646,Graduate,Resident,14 per week
+S01647,Senior,Resident,14 per week
+S01648,Senior,Commuter,Commuter Block 25
+S01649,Graduate,Resident,Unlimited
+S01650,Sophomore,Resident,10 per week
+S01651,Sophomore,Commuter,Dining Dollars Only
+S01652,Graduate,Commuter,Commuter Block 50
+S01653,Senior,Resident,Unlimited
+S01654,Sophomore,Resident,Unlimited
+S01655,Sophomore,Resident,Unlimited
+S01656,Junior,Resident,10 per week
+S01657,Junior,Resident,Unlimited
+S01658,Sophomore,Resident,10 per week
+S01659,Sophomore,Resident,10 per week
+S01660,Senior,Resident,Unlimited
+S01661,Senior,Resident,10 per week
+S01662,Junior,Resident,14 per week
+S01663,Junior,Commuter,Dining Dollars Only
+S01664,Freshman,Resident,Unlimited
+S01665,Freshman,Commuter,Commuter Block 50
+S01666,Graduate,Commuter,Commuter Block 50
+S01667,Junior,Commuter,Commuter Block 50
+S01668,Sophomore,Resident,10 per week
+S01669,Freshman,Resident,10 per week
+S01670,Freshman,Resident,14 per week
+S01671,Junior,Commuter,Dining Dollars Only
+S01672,Senior,Commuter,Commuter Block 50
+S01673,Senior,Commuter,Commuter Block 25
+S01674,Senior,Resident,14 per week
+S01675,Junior,Commuter,Commuter Block 25
+S01676,Freshman,Resident,14 per week
+S01677,Freshman,Commuter,Commuter Block 50
+S01678,Senior,Resident,Unlimited
+S01679,Graduate,Commuter,Commuter Block 25
+S01680,Sophomore,Commuter,Commuter Block 25
+S01681,Sophomore,Commuter,Commuter Block 25
+S01682,Junior,Resident,10 per week
+S01683,Senior,Commuter,Commuter Block 50
+S01684,Senior,Commuter,Commuter Block 50
+S01685,Senior,Commuter,Commuter Block 50
+S01686,Sophomore,Resident,14 per week
+S01687,Sophomore,Commuter,Commuter Block 50
+S01688,Graduate,Commuter,Commuter Block 25
+S01689,Sophomore,Resident,14 per week
+S01690,Sophomore,Resident,10 per week
+S01691,Sophomore,Resident,14 per week
+S01692,Junior,Resident,14 per week
+S01693,Sophomore,Resident,10 per week
+S01694,Freshman,Resident,Unlimited
+S01695,Graduate,Commuter,Commuter Block 25
+S01696,Junior,Commuter,Commuter Block 50
+S01697,Sophomore,Resident,10 per week
+S01698,Sophomore,Commuter,Commuter Block 50
+S01699,Freshman,Resident,14 per week
+S01700,Graduate,Commuter,Dining Dollars Only
+S01701,Freshman,Resident,10 per week
+S01702,Graduate,Resident,14 per week
+S01703,Graduate,Commuter,Dining Dollars Only
+S01704,Senior,Commuter,Commuter Block 50
+S01705,Freshman,Resident,Unlimited
+S01706,Freshman,Resident,10 per week
+S01707,Freshman,Resident,Unlimited
+S01708,Sophomore,Commuter,Commuter Block 50
+S01709,Junior,Resident,14 per week
+S01710,Senior,Commuter,Dining Dollars Only
+S01711,Junior,Resident,10 per week
+S01712,Senior,Commuter,Commuter Block 50
+S01713,Sophomore,Resident,Unlimited
+S01714,Freshman,Resident,Unlimited
+S01715,Sophomore,Resident,10 per week
+S01716,Graduate,Commuter,Commuter Block 50
+S01717,Senior,Resident,Unlimited
+S01718,Junior,Resident,Unlimited
+S01719,Sophomore,Resident,14 per week
+S01720,Freshman,Resident,10 per week
+S01721,Junior,Commuter,Commuter Block 25
+S01722,Freshman,Resident,Unlimited
+S01723,Senior,Resident,10 per week
+S01724,Junior,Commuter,Commuter Block 50
+S01725,Sophomore,Resident,10 per week
+S01726,Sophomore,Resident,14 per week
+S01727,Freshman,Resident,14 per week
+S01728,Graduate,Resident,Unlimited
+S01729,Junior,Commuter,Commuter Block 50
+S01730,Graduate,Resident,Unlimited
+S01731,Junior,Commuter,Commuter Block 25
+S01732,Sophomore,Resident,14 per week
+S01733,Freshman,Resident,14 per week
+S01734,Sophomore,Commuter,Dining Dollars Only
+S01735,Junior,Resident,14 per week
+S01736,Junior,Commuter,Dining Dollars Only
+S01737,Sophomore,Commuter,Commuter Block 50
+S01738,Senior,Commuter,Commuter Block 25
+S01739,Freshman,Resident,Unlimited
+S01740,Freshman,Resident,Unlimited
+S01741,Sophomore,Commuter,Commuter Block 25
+S01742,Junior,Commuter,Commuter Block 50
+S01743,Sophomore,Commuter,Dining Dollars Only
+S01744,Senior,Resident,14 per week
+S01745,Senior,Commuter,Commuter Block 50
+S01746,Sophomore,Resident,14 per week
+S01747,Freshman,Resident,Unlimited
+S01748,Senior,Resident,Unlimited
+S01749,Graduate,Commuter,Dining Dollars Only
+S01750,Senior,Commuter,Dining Dollars Only
+S01751,Sophomore,Commuter,Commuter Block 50
+S01752,Sophomore,Resident,14 per week
+S01753,Graduate,Commuter,Commuter Block 25
+S01754,Senior,Commuter,Dining Dollars Only
+S01755,Senior,Commuter,Commuter Block 25
+S01756,Freshman,Resident,10 per week
+S01757,Sophomore,Commuter,Commuter Block 25
+S01758,Sophomore,Resident,14 per week
+S01759,Sophomore,Commuter,Commuter Block 50
+S01760,Freshman,Resident,14 per week
+S01761,Sophomore,Resident,Unlimited
+S01762,Sophomore,Resident,14 per week
+S01763,Senior,Commuter,Commuter Block 25
+S01764,Graduate,Resident,Unlimited
+S01765,Freshman,Resident,10 per week
+S01766,Junior,Commuter,Dining Dollars Only
+S01767,Junior,Resident,Unlimited
+S01768,Freshman,Resident,10 per week
+S01769,Junior,Commuter,Commuter Block 25
+S01770,Freshman,Resident,10 per week
+S01771,Graduate,Commuter,Commuter Block 25
+S01772,Freshman,Commuter,Commuter Block 50
+S01773,Freshman,Commuter,Commuter Block 50
+S01774,Senior,Resident,Unlimited
+S01775,Senior,Commuter,Dining Dollars Only
+S01776,Sophomore,Resident,Unlimited
+S01777,Freshman,Resident,10 per week
+S01778,Freshman,Resident,10 per week
+S01779,Senior,Resident,10 per week
+S01780,Senior,Commuter,Dining Dollars Only
+S01781,Senior,Commuter,Dining Dollars Only
+S01782,Sophomore,Commuter,Commuter Block 25
+S01783,Junior,Commuter,Commuter Block 25
+S01784,Sophomore,Resident,10 per week
+S01785,Junior,Commuter,Commuter Block 25
+S01786,Sophomore,Resident,10 per week
+S01787,Junior,Resident,Unlimited
+S01788,Graduate,Commuter,Commuter Block 25
+S01789,Senior,Resident,Unlimited
+S01790,Sophomore,Commuter,Dining Dollars Only
+S01791,Junior,Resident,14 per week
+S01792,Senior,Commuter,Commuter Block 25
+S01793,Junior,Commuter,Commuter Block 25
+S01794,Freshman,Resident,14 per week
+S01795,Sophomore,Commuter,Commuter Block 25
+S01796,Senior,Commuter,Commuter Block 25
+S01797,Junior,Resident,10 per week
+S01798,Freshman,Resident,10 per week
+S01799,Graduate,Commuter,Dining Dollars Only
+S01800,Freshman,Resident,Unlimited

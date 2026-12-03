@@ -1,0 +1,421 @@
+response_id,submitted_date,class_year,most_used_location,usual_meal_time,overall_satisfaction,wait_time_rating,food_quality_rating,value_for_money_rating,top_complaint,would_use_crowd_tracker,peak_hour_diner
+R0001,2025-11-12,Freshman,Campus Center Food Court,2-5 PM,3,2,5,4,Food quality,Yes,False
+R0002,2025-11-08,Graduate,Main Dining Hall,Before 11 AM,3,2,4,4,Price/value,Maybe,False
+R0003,2025-11-04,Sophomore,Main Dining Hall,After 7 PM,4,3,4,2,Hours,Yes,False
+R0004,2025-11-05,Senior,Main Dining Hall,6-7 PM,1,2,2,2,Food quality,Maybe,True
+R0005,2025-11-17,Senior,Grab & Go Market,6-7 PM,2,3,,4,Long lines,Yes,True
+R0006,2025-11-14,Sophomore,Campus Center Food Court,6-7 PM,2,3,3,3,Price/value,Yes,True
+R0007,2025-11-18,Graduate,Campus Center Food Court,6-7 PM,2,2,4,4,Limited options,Yes,True
+R0008,2025-11-18,Graduate,Campus Center Food Court,12-1 PM,2,1,3,1,Long lines,No,True
+R0009,2025-11-16,Freshman,Library Cafe,Before 11 AM,3,4,4,2,Price/value,Yes,False
+R0010,2025-11-11,Sophomore,Grab & Go Market,2-5 PM,5,2,3,1,Limited options,Maybe,False
+R0011,2025-11-20,Sophomore,Campus Center Food Court,After 7 PM,2,2,4,2,No answer,No,False
+R0012,2025-11-15,Senior,Grab & Go Market,12-1 PM,4,2,4,4,Food quality,Yes,True
+R0013,2025-11-14,Freshman,Main Dining Hall,After 7 PM,3,5,4,4,Price/value,Yes,False
+R0014,2025-11-18,Junior,Main Dining Hall,2-5 PM,5,3,4,2,Limited options,Yes,False
+R0015,2025-11-21,Junior,Main Dining Hall,2-5 PM,3,2,3,3,Long lines,Yes,False
+R0016,2025-11-15,Senior,Main Dining Hall,12-1 PM,3,2,2,2,No answer,Yes,True
+R0017,2025-11-05,Freshman,Main Dining Hall,6-7 PM,2,1,,1,Long lines,Yes,True
+R0018,2025-11-05,Sophomore,Main Dining Hall,12-1 PM,2,2,2,4,No answer,Maybe,True
+R0019,2025-11-04,Junior,Main Dining Hall,12-1 PM,2,3,4,2,Limited options,Yes,True
+R0020,2025-11-07,Junior,Main Dining Hall,12-1 PM,3,1,4,3,Long lines,Yes,True
+R0021,2025-11-18,Graduate,Main Dining Hall,After 7 PM,5,3,4,3,No answer,Yes,False
+R0022,2025-11-14,Freshman,Grab & Go Market,6-7 PM,2,2,4,2,Long lines,Maybe,True
+R0023,2025-11-03,Sophomore,Main Dining Hall,12-1 PM,4,3,3,2,Long lines,Yes,True
+R0024,2025-11-17,Junior,Main Dining Hall,6-7 PM,3,2,3,2,Long lines,Yes,True
+R0025,2025-11-03,Senior,Main Dining Hall,After 7 PM,3,4,4,2,Price/value,Yes,False
+R0026,2025-11-13,Freshman,Campus Center Food Court,12-1 PM,1,3,5,4,Limited options,Yes,True
+R0027,2025-11-11,Sophomore,Campus Center Food Court,Before 11 AM,1,5,5,3,Food quality,Yes,False
+R0028,2025-11-08,Graduate,Main Dining Hall,12-1 PM,4,1,3,3,Long lines,Maybe,True
+R0029,2025-11-03,Junior,Main Dining Hall,12-1 PM,3,2,3,5,No answer,No,True
+R0030,2025-11-05,Junior,Main Dining Hall,12-1 PM,3,1,3,4,Hours,Yes,True
+R0031,2025-11-06,Freshman,Grab & Go Market,After 7 PM,3,4,3,2,Limited options,Yes,False
+R0032,2025-11-04,Freshman,Library Cafe,6-7 PM,5,1,3,4,Long lines,Yes,True
+R0033,2025-11-07,Freshman,Main Dining Hall,6-7 PM,2,2,4,2,No answer,Yes,True
+R0034,2025-11-09,Freshman,Campus Center Food Court,2-5 PM,5,3,3,1,Price/value,Yes,False
+R0035,2025-11-13,Graduate,Campus Center Food Court,After 7 PM,3,2,4,2,Long lines,Yes,False
+R0036,2025-11-07,Sophomore,Library Cafe,12-1 PM,4,2,4,3,Price/value,Yes,True
+R0037,2025-11-12,Sophomore,Campus Center Food Court,6-7 PM,3,1,3,,Limited options,No,True
+R0038,2025-11-21,Senior,Campus Center Food Court,12-1 PM,3,1,3,2,No answer,Yes,True
+R0039,2025-11-17,Sophomore,Grab & Go Market,2-5 PM,5,2,5,3,Food quality,Yes,False
+R0040,2025-11-08,Sophomore,Main Dining Hall,Before 11 AM,5,3,2,3,Limited options,Maybe,False
+R0041,2025-11-15,Sophomore,Main Dining Hall,Before 11 AM,5,4,3,1,Food quality,Yes,False
+R0042,2025-11-08,Sophomore,Main Dining Hall,6-7 PM,3,3,2,3,No answer,Maybe,True
+R0043,2025-11-03,Senior,Grab & Go Market,6-7 PM,3,3,3,2,Long lines,Maybe,True
+R0044,2025-11-20,Freshman,Main Dining Hall,2-5 PM,2,4,4,2,Long lines,Yes,False
+R0045,2025-11-11,Sophomore,Campus Center Food Court,After 7 PM,4,4,2,4,Price/value,Yes,False
+R0046,2025-11-15,Freshman,Campus Center Food Court,After 7 PM,3,4,3,3,Food quality,Yes,False
+R0047,2025-11-08,Freshman,Campus Center Food Court,12-1 PM,4,1,2,3,Food quality,Maybe,True
+R0048,2025-11-11,Senior,Main Dining Hall,12-1 PM,3,2,4,2,Limited options,Maybe,True
+R0049,2025-11-17,Freshman,Main Dining Hall,6-7 PM,5,3,3,3,Long lines,Maybe,True
+R0050,2025-11-21,Junior,Library Cafe,After 7 PM,4,5,4,3,Limited options,No,False
+R0051,2025-11-05,Sophomore,Main Dining Hall,12-1 PM,2,2,3,4,Long lines,Yes,True
+R0052,2025-11-19,Sophomore,Campus Center Food Court,12-1 PM,3,4,3,4,No answer,Yes,True
+R0053,2025-11-15,Sophomore,Grab & Go Market,Before 11 AM,4,3,4,,Long lines,Yes,False
+R0054,2025-11-18,Sophomore,Main Dining Hall,12-1 PM,3,3,2,3,Long lines,Yes,True
+R0055,2025-11-19,Junior,Library Cafe,6-7 PM,4,2,3,3,Hours,Yes,True
+R0056,2025-11-17,Freshman,Library Cafe,12-1 PM,3,2,4,3,Price/value,Yes,True
+R0057,2025-11-08,Freshman,Campus Center Food Court,Before 11 AM,3,2,3,3,Limited options,Yes,False
+R0058,2025-11-17,Junior,Main Dining Hall,12-1 PM,2,3,4,4,No answer,Maybe,True
+R0059,2025-11-13,Junior,Grab & Go Market,6-7 PM,3,3,3,3,Long lines,No,True
+R0060,2025-11-07,Senior,Campus Center Food Court,12-1 PM,3,1,3,4,Hours,Yes,True
+R0061,2025-11-03,Freshman,Library Cafe,6-7 PM,4,4,5,4,Long lines,Yes,True
+R0062,2025-11-03,Freshman,Grab & Go Market,6-7 PM,4,4,2,4,Limited options,Maybe,True
+R0063,2025-11-15,Senior,Main Dining Hall,6-7 PM,4,2,4,2,No answer,Yes,True
+R0064,2025-11-16,Sophomore,Campus Center Food Court,6-7 PM,2,2,3,1,Food quality,Yes,True
+R0065,2025-11-05,Sophomore,Grab & Go Market,2-5 PM,3,2,4,3,Long lines,Yes,False
+R0066,2025-11-03,Freshman,Grab & Go Market,12-1 PM,4,2,3,4,No answer,Yes,True
+R0067,2025-11-09,Freshman,Main Dining Hall,12-1 PM,3,2,3,2,Limited options,Maybe,True
+R0068,2025-11-21,Graduate,Campus Center Food Court,2-5 PM,3,3,3,,Hours,Maybe,False
+R0069,2025-11-07,Sophomore,Campus Center Food Court,2-5 PM,2,2,3,2,Price/value,No,False
+R0070,2025-11-14,Junior,Main Dining Hall,After 7 PM,4,4,4,3,Long lines,Yes,False
+R0071,2025-11-12,Junior,Main Dining Hall,12-1 PM,4,3,4,3,Long lines,Yes,True
+R0072,2025-11-12,Freshman,Main Dining Hall,6-7 PM,1,1,2,2,No answer,No,True
+R0073,2025-11-08,Junior,Main Dining Hall,After 7 PM,3,4,4,3,Limited options,Maybe,False
+R0074,2025-11-15,Freshman,Main Dining Hall,12-1 PM,4,2,5,2,No answer,Maybe,True
+R0075,2025-11-15,Sophomore,Main Dining Hall,6-7 PM,2,1,4,3,Hours,Yes,True
+R0076,2025-11-10,Graduate,Main Dining Hall,12-1 PM,2,3,5,2,Hours,Yes,True
+R0077,2025-11-10,Junior,Main Dining Hall,Before 11 AM,2,3,5,1,Long lines,Yes,False
+R0078,2025-11-03,Freshman,Main Dining Hall,12-1 PM,3,3,2,2,No answer,Yes,True
+R0079,2025-11-21,Sophomore,Main Dining Hall,2-5 PM,5,4,5,3,No answer,Maybe,False
+R0080,2025-11-12,Freshman,Main Dining Hall,12-1 PM,5,2,4,2,Long lines,Yes,True
+R0081,2025-11-09,Freshman,Main Dining Hall,12-1 PM,4,3,3,2,No answer,Yes,True
+R0082,2025-11-10,Freshman,Main Dining Hall,12-1 PM,4,2,4,,Long lines,Yes,True
+R0083,2025-11-19,Freshman,Main Dining Hall,6-7 PM,4,3,4,3,Price/value,Maybe,True
+R0084,2025-11-19,Sophomore,Main Dining Hall,Before 11 AM,5,4,4,2,Limited options,Yes,False
+R0085,2025-11-06,Freshman,Main Dining Hall,6-7 PM,1,1,3,3,Food quality,Yes,True
+R0086,2025-11-04,Freshman,Campus Center Food Court,6-7 PM,1,3,3,2,No answer,Yes,True
+R0087,2025-11-20,Senior,Campus Center Food Court,6-7 PM,4,1,2,3,Hours,Maybe,True
+R0088,2025-11-10,Freshman,Grab & Go Market,Before 11 AM,4,4,2,4,Price/value,Yes,False
+R0089,2025-11-12,Senior,Campus Center Food Court,After 7 PM,2,2,3,2,Price/value,Maybe,False
+R0090,2025-11-10,Junior,Main Dining Hall,6-7 PM,3,3,4,2,No answer,Yes,True
+R0091,2025-11-08,Junior,Grab & Go Market,Before 11 AM,4,3,2,3,Long lines,Yes,False
+R0092,2025-11-15,Sophomore,Main Dining Hall,Before 11 AM,3,4,3,4,Long lines,Maybe,False
+R0093,2025-11-13,Sophomore,Main Dining Hall,Before 11 AM,2,3,3,1,No answer,Yes,False
+R0094,2025-11-16,Sophomore,Main Dining Hall,2-5 PM,3,5,2,4,No answer,Yes,False
+R0095,2025-11-11,Junior,Main Dining Hall,12-1 PM,4,2,4,3,Long lines,No,True
+R0096,2025-11-04,Freshman,Campus Center Food Court,6-7 PM,3,1,4,1,Limited options,Yes,True
+R0097,2025-11-08,Freshman,Campus Center Food Court,6-7 PM,3,1,2,4,Limited options,Maybe,True
+R0098,2025-11-06,Junior,Main Dining Hall,6-7 PM,4,2,2,2,Limited options,Maybe,True
+R0099,2025-11-03,Junior,Main Dining Hall,Before 11 AM,3,3,5,2,No answer,Yes,False
+R0100,2025-11-05,Sophomore,Main Dining Hall,12-1 PM,3,3,3,4,Long lines,Yes,True
+R0101,2025-11-16,Freshman,Grab & Go Market,12-1 PM,4,2,3,2,Hours,Yes,True
+R0102,2025-11-21,Freshman,Campus Center Food Court,After 7 PM,4,3,4,4,Price/value,Yes,False
+R0103,2025-11-05,Freshman,Main Dining Hall,12-1 PM,3,3,3,3,Limited options,Maybe,True
+R0104,2025-11-05,Freshman,Campus Center Food Court,2-5 PM,2,2,3,3,Long lines,Maybe,False
+R0105,2025-11-11,Sophomore,Grab & Go Market,2-5 PM,4,3,2,3,Long lines,Yes,False
+R0106,2025-11-09,Junior,Campus Center Food Court,6-7 PM,2,1,3,2,Hours,Maybe,True
+R0107,2025-11-13,Sophomore,Campus Center Food Court,12-1 PM,3,3,3,1,Long lines,Yes,True
+R0108,2025-11-06,Sophomore,Grab & Go Market,6-7 PM,3,3,4,3,Price/value,Maybe,True
+R0109,2025-11-20,Sophomore,Main Dining Hall,Before 11 AM,3,2,4,4,Limited options,Yes,False
+R0110,2025-11-08,Junior,Library Cafe,2-5 PM,5,3,4,4,Food quality,Yes,False
+R0111,2025-11-21,Junior,Main Dining Hall,12-1 PM,3,2,5,4,Long lines,Yes,True
+R0112,2025-11-17,Freshman,Main Dining Hall,After 7 PM,3,2,3,4,Limited options,Maybe,False
+R0113,2025-11-06,Freshman,Main Dining Hall,2-5 PM,3,3,3,3,No answer,Yes,False
+R0114,2025-11-20,Sophomore,Main Dining Hall,6-7 PM,2,3,3,2,Hours,Maybe,True
+R0115,2025-11-18,Senior,Main Dining Hall,12-1 PM,2,1,,3,Price/value,No,True
+R0116,2025-11-15,Sophomore,Campus Center Food Court,12-1 PM,1,2,3,4,Food quality,Yes,True
+R0117,2025-11-07,Sophomore,Campus Center Food Court,2-5 PM,3,2,4,3,Limited options,Yes,False
+R0118,2025-11-19,Freshman,Campus Center Food Court,12-1 PM,1,3,3,4,Long lines,Yes,True
+R0119,2025-11-03,Junior,Main Dining Hall,2-5 PM,3,4,2,3,No answer,Maybe,False
+R0120,2025-11-15,Graduate,Main Dining Hall,12-1 PM,3,2,3,4,Hours,Yes,True
+R0121,2025-11-14,Freshman,Library Cafe,6-7 PM,5,5,4,3,Price/value,No,True
+R0122,2025-11-07,Senior,Main Dining Hall,6-7 PM,3,2,2,3,Hours,Yes,True
+R0123,2025-11-06,Freshman,Main Dining Hall,6-7 PM,4,4,1,3,Limited options,Yes,True
+R0124,2025-11-17,Sophomore,Main Dining Hall,6-7 PM,4,2,4,2,No answer,Yes,True
+R0125,2025-11-15,Senior,Campus Center Food Court,6-7 PM,2,2,4,3,Limited options,Yes,True
+R0126,2025-11-09,Junior,Main Dining Hall,6-7 PM,3,2,5,2,Long lines,No,True
+R0127,2025-11-16,Graduate,Grab & Go Market,12-1 PM,5,3,2,3,Long lines,No,True
+R0128,2025-11-21,Freshman,Campus Center Food Court,After 7 PM,3,3,4,3,Long lines,Yes,False
+R0129,2025-11-07,Junior,Main Dining Hall,12-1 PM,4,3,4,3,Limited options,Maybe,True
+R0130,2025-11-13,Junior,Main Dining Hall,6-7 PM,3,3,4,2,Price/value,Yes,True
+R0131,2025-11-08,Freshman,Grab & Go Market,2-5 PM,4,2,4,3,Price/value,No,False
+R0132,2025-11-09,Senior,Main Dining Hall,6-7 PM,1,1,3,3,Long lines,No,True
+R0133,2025-11-14,Junior,Grab & Go Market,12-1 PM,3,1,2,2,Limited options,Yes,True
+R0134,2025-11-03,Graduate,Campus Center Food Court,After 7 PM,3,3,3,,Price/value,Yes,False
+R0135,2025-11-06,Sophomore,Campus Center Food Court,12-1 PM,2,1,2,3,Long lines,No,True
+R0136,2025-11-08,Sophomore,Grab & Go Market,6-7 PM,4,1,5,2,Long lines,No,True
+R0137,2025-11-11,Senior,Main Dining Hall,6-7 PM,3,1,3,3,Long lines,Yes,True
+R0138,2025-11-10,Junior,Main Dining Hall,6-7 PM,4,1,3,2,Hours,Maybe,True
+R0139,2025-11-07,Junior,Main Dining Hall,After 7 PM,3,4,3,2,Long lines,Maybe,False
+R0140,2025-11-09,Freshman,Library Cafe,2-5 PM,4,3,3,4,Price/value,Maybe,False
+R0141,2025-11-18,Sophomore,Main Dining Hall,12-1 PM,4,3,4,5,Limited options,Yes,True
+R0142,2025-11-17,Sophomore,Main Dining Hall,After 7 PM,4,4,3,1,Long lines,Yes,False
+R0143,2025-11-17,Sophomore,Campus Center Food Court,2-5 PM,3,3,4,2,Limited options,Yes,False
+R0144,2025-11-20,Freshman,Main Dining Hall,6-7 PM,1,2,,2,Food quality,Yes,True
+R0145,2025-11-13,Senior,Main Dining Hall,12-1 PM,4,2,3,5,Limited options,Maybe,True
+R0146,2025-11-05,Junior,Main Dining Hall,After 7 PM,4,2,3,3,Food quality,Yes,False
+R0147,2025-11-08,Freshman,Campus Center Food Court,6-7 PM,4,1,4,1,Food quality,Yes,True
+R0148,2025-11-21,Sophomore,Main Dining Hall,12-1 PM,2,2,4,4,Long lines,Maybe,True
+R0149,2025-11-12,Junior,Grab & Go Market,6-7 PM,4,2,3,2,Hours,Yes,True
+R0150,2025-11-07,Freshman,Library Cafe,12-1 PM,4,3,3,2,Price/value,No,True
+R0151,2025-11-08,Sophomore,Library Cafe,12-1 PM,3,1,4,3,Long lines,Yes,True
+R0152,2025-11-05,Freshman,Grab & Go Market,Before 11 AM,5,4,1,3,Limited options,Yes,False
+R0153,2025-11-14,Senior,Main Dining Hall,Before 11 AM,3,4,2,2,Price/value,Yes,False
+R0154,2025-11-15,Sophomore,Campus Center Food Court,2-5 PM,3,3,5,3,Long lines,Yes,False
+R0155,2025-11-08,Graduate,Main Dining Hall,Before 11 AM,4,3,4,5,Hours,Yes,False
+R0156,2025-11-07,Sophomore,Main Dining Hall,12-1 PM,3,2,5,3,Food quality,Yes,True
+R0157,2025-11-18,Freshman,Main Dining Hall,12-1 PM,3,1,5,3,Food quality,Yes,True
+R0158,2025-11-17,Sophomore,Grab & Go Market,After 7 PM,3,3,4,3,Long lines,Yes,False
+R0159,2025-11-03,Graduate,Campus Center Food Court,After 7 PM,2,2,,3,Food quality,Yes,False
+R0160,2025-11-11,Freshman,Main Dining Hall,2-5 PM,5,5,3,3,Hours,Yes,False
+R0161,2025-11-16,Freshman,Main Dining Hall,After 7 PM,2,5,2,1,Food quality,Yes,False
+R0162,2025-11-08,Freshman,Campus Center Food Court,6-7 PM,2,1,2,1,Limited options,No,True
+R0163,2025-11-05,Senior,Main Dining Hall,Before 11 AM,4,3,2,1,Hours,Maybe,False
+R0164,2025-11-14,Sophomore,Grab & Go Market,12-1 PM,3,3,3,2,Long lines,Yes,True
+R0165,2025-11-04,Sophomore,Campus Center Food Court,After 7 PM,3,1,,4,Limited options,Maybe,False
+R0166,2025-11-12,Freshman,Campus Center Food Court,12-1 PM,1,2,4,3,Hours,Maybe,True
+R0167,2025-11-13,Sophomore,Main Dining Hall,6-7 PM,4,3,3,4,No answer,Yes,True
+R0168,2025-11-03,Freshman,Campus Center Food Court,6-7 PM,3,1,3,2,Price/value,Yes,True
+R0169,2025-11-03,Junior,Campus Center Food Court,12-1 PM,2,3,4,1,Price/value,Maybe,True
+R0170,2025-11-15,Freshman,Main Dining Hall,6-7 PM,3,3,2,,Long lines,Maybe,True
+R0171,2025-11-08,Sophomore,Main Dining Hall,6-7 PM,2,1,3,3,Long lines,Yes,True
+R0172,2025-11-17,Junior,Main Dining Hall,Before 11 AM,3,4,4,3,Long lines,Yes,False
+R0173,2025-11-14,Junior,Grab & Go Market,6-7 PM,5,2,4,2,Long lines,Maybe,True
+R0174,2025-11-07,Graduate,Main Dining Hall,12-1 PM,4,3,2,3,Food quality,Yes,True
+R0175,2025-11-10,Junior,Main Dining Hall,2-5 PM,2,4,,3,Long lines,Yes,False
+R0176,2025-11-18,Junior,Library Cafe,2-5 PM,4,1,3,2,Limited options,Yes,False
+R0177,2025-11-10,Freshman,Grab & Go Market,Before 11 AM,3,5,2,3,Hours,Yes,False
+R0178,2025-11-19,Sophomore,Main Dining Hall,12-1 PM,2,1,4,3,Price/value,Yes,True
+R0179,2025-11-07,Junior,Campus Center Food Court,6-7 PM,2,1,4,3,Limited options,Yes,True
+R0180,2025-11-09,Freshman,Main Dining Hall,12-1 PM,4,3,4,4,Price/value,Yes,True
+R0181,2025-11-10,Sophomore,Main Dining Hall,Before 11 AM,4,3,3,4,Limited options,Yes,False
+R0182,2025-11-04,Sophomore,Main Dining Hall,12-1 PM,5,1,3,2,Long lines,Yes,True
+R0183,2025-11-15,Freshman,Main Dining Hall,After 7 PM,2,3,3,2,Hours,No,False
+R0184,2025-11-18,Senior,Main Dining Hall,6-7 PM,3,1,3,4,Limited options,Yes,True
+R0185,2025-11-08,Sophomore,Campus Center Food Court,After 7 PM,3,5,4,1,Limited options,Yes,False
+R0186,2025-11-13,Sophomore,Main Dining Hall,12-1 PM,5,2,2,2,Price/value,Yes,True
+R0187,2025-11-09,Senior,Main Dining Hall,6-7 PM,4,2,3,3,Food quality,Yes,True
+R0188,2025-11-13,Freshman,Campus Center Food Court,6-7 PM,3,1,4,4,Long lines,No,True
+R0189,2025-11-13,Senior,Campus Center Food Court,2-5 PM,3,4,3,2,Long lines,Maybe,False
+R0190,2025-11-16,Senior,Main Dining Hall,12-1 PM,4,3,4,4,Limited options,No,True
+R0191,2025-11-21,Sophomore,Grab & Go Market,6-7 PM,4,5,4,2,Price/value,Yes,True
+R0192,2025-11-05,Junior,Main Dining Hall,6-7 PM,3,2,4,2,Long lines,Yes,True
+R0193,2025-11-18,Senior,Campus Center Food Court,2-5 PM,3,3,2,3,Limited options,Maybe,False
+R0194,2025-11-04,Sophomore,Campus Center Food Court,6-7 PM,1,3,2,3,Price/value,Yes,True
+R0195,2025-11-10,Graduate,Main Dining Hall,6-7 PM,1,2,3,1,Limited options,No,True
+R0196,2025-11-06,Freshman,Campus Center Food Court,6-7 PM,3,2,4,3,Price/value,Maybe,True
+R0197,2025-11-05,Sophomore,Main Dining Hall,6-7 PM,4,1,4,4,Limited options,No,True
+R0198,2025-11-15,Senior,Grab & Go Market,6-7 PM,3,3,4,3,Limited options,No,True
+R0199,2025-11-04,Sophomore,Campus Center Food Court,6-7 PM,4,1,3,3,Long lines,Maybe,True
+R0200,2025-11-05,Freshman,Campus Center Food Court,After 7 PM,4,2,3,4,Price/value,Maybe,False
+R0201,2025-11-04,Junior,Grab & Go Market,12-1 PM,3,1,3,3,Hours,No,True
+R0202,2025-11-09,Freshman,Main Dining Hall,2-5 PM,2,2,3,2,Hours,Yes,False
+R0203,2025-11-13,Junior,Grab & Go Market,2-5 PM,5,3,3,1,No answer,Maybe,False
+R0204,2025-11-19,Senior,Main Dining Hall,After 7 PM,3,4,4,3,Limited options,Maybe,False
+R0205,2025-11-13,Sophomore,Main Dining Hall,2-5 PM,5,3,3,2,Long lines,Maybe,False
+R0206,2025-11-15,Freshman,Campus Center Food Court,Before 11 AM,3,2,2,2,Limited options,Yes,False
+R0207,2025-11-07,Freshman,Grab & Go Market,2-5 PM,4,4,3,3,Long lines,Yes,False
+R0208,2025-11-16,Senior,Main Dining Hall,12-1 PM,3,2,3,3,Price/value,No,True
+R0209,2025-11-19,Graduate,Grab & Go Market,6-7 PM,3,1,2,2,Food quality,Yes,True
+R0210,2025-11-19,Freshman,Campus Center Food Court,2-5 PM,2,1,4,5,Food quality,Yes,False
+R0211,2025-11-20,Senior,Main Dining Hall,After 7 PM,5,3,5,2,Long lines,Yes,False
+R0212,2025-11-13,Junior,Grab & Go Market,After 7 PM,3,4,4,4,Long lines,Yes,False
+R0213,2025-11-04,Junior,Grab & Go Market,12-1 PM,3,4,3,5,Limited options,Maybe,True
+R0214,2025-11-19,Freshman,Campus Center Food Court,6-7 PM,3,2,3,2,Limited options,Yes,True
+R0215,2025-11-18,Senior,Grab & Go Market,12-1 PM,2,3,4,4,No answer,Yes,True
+R0216,2025-11-04,Sophomore,Library Cafe,6-7 PM,3,3,4,4,Long lines,Yes,True
+R0217,2025-11-21,Sophomore,Main Dining Hall,2-5 PM,3,3,3,4,Long lines,Maybe,False
+R0218,2025-11-13,Sophomore,Campus Center Food Court,12-1 PM,3,1,4,3,Limited options,Maybe,True
+R0219,2025-11-13,Freshman,Main Dining Hall,Before 11 AM,3,4,2,2,Long lines,Maybe,False
+R0220,2025-11-21,Sophomore,Campus Center Food Court,Before 11 AM,3,3,3,4,Limited options,Yes,False
+R0221,2025-11-16,Sophomore,Main Dining Hall,6-7 PM,2,2,3,3,Long lines,Maybe,True
+R0222,2025-11-03,Graduate,Main Dining Hall,After 7 PM,3,4,3,4,Long lines,Maybe,False
+R0223,2025-11-20,Graduate,Main Dining Hall,12-1 PM,3,3,4,3,Long lines,Yes,True
+R0224,2025-11-05,Sophomore,Main Dining Hall,6-7 PM,4,2,5,5,Hours,Yes,True
+R0225,2025-11-19,Senior,Main Dining Hall,After 7 PM,5,4,3,3,Long lines,Yes,False
+R0226,2025-11-11,Junior,Main Dining Hall,After 7 PM,4,4,4,3,Limited options,Yes,False
+R0227,2025-11-07,Freshman,Main Dining Hall,Before 11 AM,2,3,3,3,No answer,Yes,False
+R0228,2025-11-13,Senior,Main Dining Hall,6-7 PM,2,1,2,1,Long lines,Yes,True
+R0229,2025-11-10,Senior,Main Dining Hall,6-7 PM,4,3,3,3,Food quality,Yes,True
+R0230,2025-11-10,Junior,Campus Center Food Court,2-5 PM,2,3,3,4,Price/value,Yes,False
+R0231,2025-11-19,Sophomore,Grab & Go Market,6-7 PM,3,1,4,2,Long lines,Yes,True
+R0232,2025-11-07,Junior,Campus Center Food Court,Before 11 AM,2,3,3,4,Price/value,Yes,False
+R0233,2025-11-04,Freshman,Main Dining Hall,12-1 PM,3,2,4,4,Food quality,Yes,True
+R0234,2025-11-13,Senior,Main Dining Hall,6-7 PM,3,2,2,4,Hours,Maybe,True
+R0235,2025-11-19,Freshman,Campus Center Food Court,12-1 PM,3,1,2,4,No answer,Yes,True
+R0236,2025-11-15,Senior,Campus Center Food Court,2-5 PM,3,4,3,2,Limited options,Maybe,False
+R0237,2025-11-05,Senior,Main Dining Hall,6-7 PM,2,2,5,2,Price/value,Yes,True
+R0238,2025-11-06,Junior,Campus Center Food Court,2-5 PM,2,5,3,3,Price/value,Yes,False
+R0239,2025-11-07,Freshman,Campus Center Food Court,12-1 PM,3,2,3,3,Long lines,No,True
+R0240,2025-11-10,Sophomore,Main Dining Hall,12-1 PM,2,2,4,2,No answer,No,True
+R0241,2025-11-03,Graduate,Main Dining Hall,6-7 PM,2,1,4,5,Long lines,Yes,True
+R0242,2025-11-07,Senior,Campus Center Food Court,After 7 PM,3,3,2,2,Long lines,Yes,False
+R0243,2025-11-21,Junior,Main Dining Hall,6-7 PM,4,3,4,3,Long lines,Yes,True
+R0244,2025-11-14,Freshman,Main Dining Hall,2-5 PM,3,4,3,3,Hours,Maybe,False
+R0245,2025-11-13,Senior,Main Dining Hall,6-7 PM,3,2,2,2,No answer,Yes,True
+R0246,2025-11-13,Graduate,Grab & Go Market,2-5 PM,4,3,4,3,Long lines,Yes,False
+R0247,2025-11-03,Freshman,Main Dining Hall,12-1 PM,3,2,3,4,Long lines,Yes,True
+R0248,2025-11-15,Junior,Grab & Go Market,Before 11 AM,3,4,4,4,Long lines,Yes,False
+R0249,2025-11-12,Freshman,Campus Center Food Court,6-7 PM,4,2,,2,Long lines,Yes,True
+R0250,2025-11-20,Freshman,Main Dining Hall,6-7 PM,2,1,3,2,Long lines,Yes,True
+R0251,2025-11-20,Freshman,Grab & Go Market,Before 11 AM,3,4,2,3,Limited options,Yes,False
+R0252,2025-11-09,Sophomore,Main Dining Hall,6-7 PM,3,3,3,3,Long lines,Maybe,True
+R0253,2025-11-04,Sophomore,Library Cafe,6-7 PM,4,2,2,3,Limited options,Maybe,True
+R0254,2025-11-08,Graduate,Main Dining Hall,2-5 PM,3,5,5,4,Long lines,Yes,False
+R0255,2025-11-04,Sophomore,Main Dining Hall,After 7 PM,4,3,2,1,Limited options,Maybe,False
+R0256,2025-11-10,Junior,Library Cafe,12-1 PM,4,3,3,4,Price/value,Yes,True
+R0257,2025-11-20,Senior,Main Dining Hall,6-7 PM,2,2,3,5,Food quality,No,True
+R0258,2025-11-09,Junior,Main Dining Hall,12-1 PM,4,2,3,3,Price/value,Yes,True
+R0259,2025-11-07,Freshman,Main Dining Hall,Before 11 AM,3,2,5,3,Limited options,Yes,False
+R0260,2025-11-08,Sophomore,Main Dining Hall,12-1 PM,2,2,5,3,Price/value,No,True
+R0261,2025-11-10,Senior,Main Dining Hall,After 7 PM,5,3,4,3,Limited options,Maybe,False
+R0262,2025-11-17,Freshman,Campus Center Food Court,6-7 PM,1,1,4,3,Limited options,Maybe,True
+R0263,2025-11-05,Freshman,Campus Center Food Court,12-1 PM,3,3,4,2,Long lines,Yes,True
+R0264,2025-11-20,Freshman,Main Dining Hall,12-1 PM,2,2,4,2,Price/value,Maybe,True
+R0265,2025-11-07,Senior,Grab & Go Market,6-7 PM,4,1,3,3,Long lines,Yes,True
+R0266,2025-11-18,Graduate,Main Dining Hall,12-1 PM,1,2,4,,Limited options,Maybe,True
+R0267,2025-11-06,Senior,Campus Center Food Court,6-7 PM,3,2,4,3,Limited options,Yes,True
+R0268,2025-11-20,Senior,Main Dining Hall,2-5 PM,4,4,3,3,Limited options,No,False
+R0269,2025-11-07,Senior,Grab & Go Market,After 7 PM,3,4,5,4,Price/value,Maybe,False
+R0270,2025-11-03,Junior,Grab & Go Market,6-7 PM,4,2,3,1,Long lines,Maybe,True
+R0271,2025-11-13,Sophomore,Main Dining Hall,12-1 PM,4,2,4,4,Food quality,Yes,True
+R0272,2025-11-09,Freshman,Library Cafe,2-5 PM,4,3,5,2,Long lines,No,False
+R0273,2025-11-07,Junior,Main Dining Hall,6-7 PM,2,2,1,3,Food quality,Yes,True
+R0274,2025-11-09,Freshman,Grab & Go Market,Before 11 AM,4,4,3,3,Long lines,Yes,False
+R0275,2025-11-03,Senior,Main Dining Hall,2-5 PM,3,3,2,3,No answer,Yes,False
+R0276,2025-11-08,Freshman,Main Dining Hall,6-7 PM,4,2,4,3,Limited options,Yes,True
+R0277,2025-11-21,Junior,Main Dining Hall,2-5 PM,4,4,2,2,No answer,Yes,False
+R0278,2025-11-07,Graduate,Library Cafe,2-5 PM,5,4,4,2,Limited options,Maybe,False
+R0279,2025-11-17,Senior,Library Cafe,6-7 PM,3,2,2,2,Price/value,No,True
+R0280,2025-11-09,Freshman,Grab & Go Market,12-1 PM,3,3,4,4,Long lines,Yes,True
+R0281,2025-11-03,Graduate,Campus Center Food Court,After 7 PM,3,3,4,5,Long lines,No,False
+R0282,2025-11-09,Junior,Main Dining Hall,12-1 PM,3,2,4,3,Food quality,No,True
+R0283,2025-11-09,Junior,Campus Center Food Court,Before 11 AM,2,2,3,2,Food quality,Yes,False
+R0284,2025-11-21,Junior,Library Cafe,6-7 PM,3,4,2,4,No answer,Maybe,True
+R0285,2025-11-08,Junior,Main Dining Hall,12-1 PM,4,1,2,3,Food quality,Yes,True
+R0286,2025-11-08,Freshman,Campus Center Food Court,12-1 PM,3,1,3,3,Hours,Yes,True
+R0287,2025-11-21,Graduate,Library Cafe,2-5 PM,4,2,4,4,Price/value,Yes,False
+R0288,2025-11-17,Freshman,Campus Center Food Court,After 7 PM,1,3,4,3,Hours,Yes,False
+R0289,2025-11-08,Freshman,Main Dining Hall,2-5 PM,3,3,3,2,Long lines,Yes,False
+R0290,2025-11-10,Freshman,Campus Center Food Court,12-1 PM,2,2,3,3,Long lines,No,True
+R0291,2025-11-21,Freshman,Grab & Go Market,2-5 PM,5,4,3,2,Food quality,Yes,False
+R0292,2025-11-04,Sophomore,Main Dining Hall,12-1 PM,2,2,2,2,Food quality,Maybe,True
+R0293,2025-11-21,Freshman,Main Dining Hall,6-7 PM,4,2,5,5,Long lines,Maybe,True
+R0294,2025-11-10,Freshman,Campus Center Food Court,6-7 PM,2,1,2,2,Long lines,No,True
+R0295,2025-11-06,Freshman,Campus Center Food Court,After 7 PM,4,3,4,5,Hours,Yes,False
+R0296,2025-11-17,Freshman,Campus Center Food Court,6-7 PM,2,3,1,,No answer,No,True
+R0297,2025-11-14,Freshman,Main Dining Hall,6-7 PM,3,3,3,4,Long lines,Yes,True
+R0298,2025-11-07,Sophomore,Main Dining Hall,12-1 PM,2,1,4,3,Price/value,No,True
+R0299,2025-11-05,Senior,Campus Center Food Court,12-1 PM,3,2,4,1,Long lines,Yes,True
+R0300,2025-11-03,Freshman,Main Dining Hall,Before 11 AM,5,2,5,1,Long lines,Maybe,False
+R0301,2025-11-05,Senior,Grab & Go Market,12-1 PM,3,2,3,4,Hours,No,True
+R0302,2025-11-04,Freshman,Grab & Go Market,Before 11 AM,5,3,2,3,No answer,Yes,False
+R0303,2025-11-04,Freshman,Library Cafe,Before 11 AM,4,2,4,4,Limited options,Yes,False
+R0304,2025-11-04,Sophomore,Campus Center Food Court,6-7 PM,3,2,4,4,Long lines,Yes,True
+R0305,2025-11-16,Junior,Main Dining Hall,6-7 PM,2,3,5,2,Long lines,Yes,True
+R0306,2025-11-05,Graduate,Campus Center Food Court,2-5 PM,5,4,3,2,Hours,Yes,False
+R0307,2025-11-05,Senior,Main Dining Hall,12-1 PM,3,2,4,3,Limited options,Maybe,True
+R0308,2025-11-05,Freshman,Main Dining Hall,2-5 PM,4,4,3,4,Long lines,No,False
+R0309,2025-11-12,Freshman,Main Dining Hall,12-1 PM,3,3,2,3,Price/value,Yes,True
+R0310,2025-11-15,Freshman,Campus Center Food Court,12-1 PM,2,1,4,3,Long lines,Maybe,True
+R0311,2025-11-19,Freshman,Main Dining Hall,2-5 PM,2,3,3,3,Long lines,Yes,False
+R0312,2025-11-08,Senior,Main Dining Hall,Before 11 AM,3,3,3,4,Hours,Yes,False
+R0313,2025-11-17,Freshman,Main Dining Hall,6-7 PM,2,3,3,4,Long lines,Maybe,True
+R0314,2025-11-08,Graduate,Main Dining Hall,After 7 PM,5,4,3,3,Price/value,Yes,False
+R0315,2025-11-21,Graduate,Library Cafe,2-5 PM,3,3,4,4,Limited options,Yes,False
+R0316,2025-11-04,Freshman,Grab & Go Market,12-1 PM,5,2,4,4,Price/value,Yes,True
+R0317,2025-11-13,Graduate,Campus Center Food Court,2-5 PM,4,3,3,5,Food quality,Yes,False
+R0318,2025-11-04,Graduate,Campus Center Food Court,12-1 PM,3,1,5,2,Long lines,Yes,True
+R0319,2025-11-09,Sophomore,Campus Center Food Court,2-5 PM,3,3,4,1,Long lines,Maybe,False
+R0320,2025-11-21,Sophomore,Campus Center Food Court,After 7 PM,3,1,5,3,Hours,Maybe,False
+R0321,2025-11-16,Sophomore,Main Dining Hall,6-7 PM,3,1,3,5,Price/value,Yes,True
+R0322,2025-11-15,Junior,Campus Center Food Court,2-5 PM,4,3,2,3,Price/value,Maybe,False
+R0323,2025-11-10,Freshman,Campus Center Food Court,Before 11 AM,1,4,4,2,Limited options,Yes,False
+R0324,2025-11-04,Freshman,Library Cafe,6-7 PM,4,2,2,5,Long lines,Yes,True
+R0325,2025-11-16,Sophomore,Grab & Go Market,12-1 PM,2,3,2,3,Limited options,Yes,True
+R0326,2025-11-04,Freshman,Grab & Go Market,After 7 PM,5,3,4,5,Long lines,Maybe,False
+R0327,2025-11-12,Freshman,Library Cafe,2-5 PM,4,3,5,4,Long lines,No,False
+R0328,2025-11-08,Freshman,Grab & Go Market,12-1 PM,3,3,2,3,Long lines,Yes,True
+R0329,2025-11-04,Freshman,Main Dining Hall,2-5 PM,4,3,5,2,Long lines,Yes,False
+R0330,2025-11-03,Sophomore,Main Dining Hall,After 7 PM,3,4,4,2,No answer,Maybe,False
+R0331,2025-11-10,Freshman,Main Dining Hall,12-1 PM,2,1,3,5,No answer,Yes,True
+R0332,2025-11-11,Sophomore,Campus Center Food Court,Before 11 AM,4,5,3,2,Food quality,Yes,False
+R0333,2025-11-08,Freshman,Main Dining Hall,6-7 PM,3,2,3,4,Hours,Yes,True
+R0334,2025-11-19,Freshman,Main Dining Hall,12-1 PM,4,2,4,4,Limited options,Maybe,True
+R0335,2025-11-04,Junior,Grab & Go Market,Before 11 AM,4,4,3,4,Limited options,Maybe,False
+R0336,2025-11-05,Freshman,Main Dining Hall,6-7 PM,3,1,2,2,Price/value,Yes,True
+R0337,2025-11-16,Sophomore,Library Cafe,6-7 PM,3,3,4,,Long lines,Yes,True
+R0338,2025-11-11,Graduate,Main Dining Hall,6-7 PM,2,2,4,2,Hours,Yes,True
+R0339,2025-11-08,Senior,Main Dining Hall,After 7 PM,3,3,4,3,Price/value,Yes,False
+R0340,2025-11-09,Graduate,Grab & Go Market,12-1 PM,3,3,,4,Food quality,Yes,True
+R0341,2025-11-17,Junior,Campus Center Food Court,6-7 PM,2,2,2,3,Long lines,No,True
+R0342,2025-11-18,Senior,Campus Center Food Court,2-5 PM,3,3,2,3,Long lines,Yes,False
+R0343,2025-11-18,Sophomore,Main Dining Hall,Before 11 AM,3,2,3,3,Price/value,Yes,False
+R0344,2025-11-11,Freshman,Main Dining Hall,6-7 PM,3,2,4,4,Food quality,Yes,True
+R0345,2025-11-08,Junior,Main Dining Hall,12-1 PM,2,4,4,3,Limited options,Yes,True
+R0346,2025-11-16,Sophomore,Main Dining Hall,2-5 PM,4,3,4,3,Long lines,Yes,False
+R0347,2025-11-13,Sophomore,Main Dining Hall,6-7 PM,3,1,1,3,Long lines,Yes,True
+R0348,2025-11-21,Junior,Main Dining Hall,12-1 PM,2,2,3,3,No answer,Yes,True
+R0349,2025-11-09,Sophomore,Library Cafe,6-7 PM,3,3,3,3,Long lines,Yes,True
+R0350,2025-11-04,Junior,Campus Center Food Court,12-1 PM,2,4,2,4,Limited options,Yes,True
+R0351,2025-11-08,Sophomore,Main Dining Hall,12-1 PM,3,3,5,2,Long lines,Yes,True
+R0352,2025-11-19,Freshman,Main Dining Hall,6-7 PM,5,1,4,4,Price/value,Yes,True
+R0353,2025-11-10,Junior,Campus Center Food Court,6-7 PM,2,2,3,4,Limited options,Yes,True
+R0354,2025-11-14,Freshman,Main Dining Hall,6-7 PM,4,1,2,1,Long lines,Yes,True
+R0355,2025-11-06,Senior,Main Dining Hall,Before 11 AM,3,3,2,2,Food quality,No,False
+R0356,2025-11-09,Junior,Grab & Go Market,After 7 PM,4,3,3,3,Long lines,Yes,False
+R0357,2025-11-09,Sophomore,Main Dining Hall,6-7 PM,3,2,5,,Limited options,No,True
+R0358,2025-11-07,Senior,Campus Center Food Court,6-7 PM,3,1,3,4,Limited options,No,True
+R0359,2025-11-09,Sophomore,Campus Center Food Court,12-1 PM,1,2,4,2,Long lines,Maybe,True
+R0360,2025-11-18,Graduate,Campus Center Food Court,6-7 PM,2,3,4,3,No answer,Maybe,True
+R0361,2025-11-07,Senior,Main Dining Hall,12-1 PM,3,2,2,3,Price/value,Yes,True
+R0362,2025-11-06,Senior,Grab & Go Market,6-7 PM,4,2,4,3,Food quality,Yes,True
+R0363,2025-11-18,Senior,Grab & Go Market,6-7 PM,4,2,3,3,Long lines,Yes,True
+R0364,2025-11-16,Sophomore,Main Dining Hall,12-1 PM,2,2,2,1,Price/value,Maybe,True
+R0365,2025-11-08,Junior,Library Cafe,Before 11 AM,4,4,3,4,Long lines,Yes,False
+R0366,2025-11-06,Graduate,Main Dining Hall,Before 11 AM,4,3,,3,Price/value,Maybe,False
+R0367,2025-11-20,Junior,Library Cafe,After 7 PM,3,5,2,3,Hours,Yes,False
+R0368,2025-11-13,Sophomore,Campus Center Food Court,12-1 PM,3,2,3,3,No answer,Yes,True
+R0369,2025-11-14,Junior,Grab & Go Market,6-7 PM,3,3,2,3,No answer,Yes,True
+R0370,2025-11-15,Junior,Main Dining Hall,12-1 PM,4,1,4,2,Limited options,Yes,True
+R0371,2025-11-16,Senior,Main Dining Hall,After 7 PM,4,4,4,1,Long lines,Yes,False
+R0372,2025-11-09,Graduate,Main Dining Hall,12-1 PM,4,3,4,3,Long lines,Maybe,True
+R0373,2025-11-21,Junior,Campus Center Food Court,After 7 PM,3,4,2,2,Limited options,Yes,False
+R0374,2025-11-04,Freshman,Main Dining Hall,12-1 PM,2,1,3,3,Limited options,Yes,True
+R0375,2025-11-20,Sophomore,Campus Center Food Court,12-1 PM,4,1,2,4,Price/value,Maybe,True
+R0376,2025-11-05,Freshman,Campus Center Food Court,12-1 PM,3,2,2,4,Limited options,Yes,True
+R0377,2025-11-13,Sophomore,Main Dining Hall,6-7 PM,4,1,1,1,Limited options,No,True
+R0378,2025-11-07,Sophomore,Grab & Go Market,12-1 PM,4,3,4,4,Long lines,No,True
+R0379,2025-11-07,Junior,Main Dining Hall,6-7 PM,4,1,5,4,Limited options,Yes,True
+R0380,2025-11-07,Senior,Library Cafe,6-7 PM,3,3,4,3,Limited options,Yes,True
+R0381,2025-11-16,Freshman,Main Dining Hall,12-1 PM,3,1,4,3,Limited options,Maybe,True
+R0382,2025-11-06,Freshman,Grab & Go Market,12-1 PM,2,2,3,3,Long lines,Yes,True
+R0383,2025-11-07,Freshman,Campus Center Food Court,After 7 PM,2,3,3,3,Price/value,No,False
+R0384,2025-11-19,Sophomore,Main Dining Hall,2-5 PM,3,4,4,4,Long lines,Yes,False
+R0385,2025-11-14,Sophomore,Campus Center Food Court,Before 11 AM,4,4,4,2,Food quality,No,False
+R0386,2025-11-07,Freshman,Main Dining Hall,6-7 PM,3,1,3,2,Hours,Maybe,True
+R0387,2025-11-19,Freshman,Library Cafe,12-1 PM,4,1,3,,Hours,Yes,True
+R0388,2025-11-08,Junior,Grab & Go Market,6-7 PM,4,2,2,1,Price/value,Yes,True
+R0389,2025-11-13,Sophomore,Main Dining Hall,After 7 PM,2,3,5,3,Price/value,Yes,False
+R0390,2025-11-14,Freshman,Grab & Go Market,2-5 PM,4,2,4,4,Long lines,Yes,False
+R0391,2025-11-09,Junior,Grab & Go Market,2-5 PM,3,4,3,2,Price/value,Yes,False
+R0392,2025-11-17,Sophomore,Main Dining Hall,After 7 PM,3,2,3,2,Limited options,Yes,False
+R0393,2025-11-04,Freshman,Library Cafe,Before 11 AM,4,4,3,3,No answer,Maybe,False
+R0394,2025-11-20,Sophomore,Main Dining Hall,Before 11 AM,4,3,2,5,Food quality,Yes,False
+R0395,2025-11-06,Freshman,Campus Center Food Court,12-1 PM,3,2,4,3,Limited options,No,True
+R0396,2025-11-03,Sophomore,Main Dining Hall,6-7 PM,5,2,4,2,Limited options,Yes,True
+R0397,2025-11-10,Graduate,Campus Center Food Court,2-5 PM,4,2,3,4,Hours,Yes,False
+R0398,2025-11-14,Junior,Main Dining Hall,12-1 PM,3,3,4,2,Long lines,Maybe,True
+R0399,2025-11-04,Senior,Main Dining Hall,12-1 PM,2,1,2,1,Long lines,Yes,True
+R0400,2025-11-03,Sophomore,Main Dining Hall,6-7 PM,2,2,3,3,Long lines,Maybe,True
+R0401,2025-11-16,Junior,Main Dining Hall,6-7 PM,1,2,2,5,Long lines,Yes,True
+R0402,2025-11-06,Freshman,Main Dining Hall,12-1 PM,3,3,5,3,Long lines,Yes,True
+R0403,2025-11-10,Sophomore,Campus Center Food Court,6-7 PM,3,1,4,2,Limited options,Yes,True
+R0404,2025-11-08,Junior,Main Dining Hall,6-7 PM,2,1,4,4,Long lines,Yes,True
+R0405,2025-11-19,Freshman,Campus Center Food Court,After 7 PM,3,3,2,1,Hours,Maybe,False
+R0406,2025-11-13,Freshman,Library Cafe,6-7 PM,3,2,2,1,No answer,Yes,True
+R0407,2025-11-03,Sophomore,Main Dining Hall,6-7 PM,3,2,4,4,Long lines,No,True
+R0408,2025-11-09,Senior,Main Dining Hall,After 7 PM,3,3,,4,Limited options,Yes,False
+R0409,2025-11-15,Junior,Campus Center Food Court,6-7 PM,2,1,4,3,Hours,Maybe,True
+R0410,2025-11-03,Freshman,Main Dining Hall,After 7 PM,3,5,3,3,Long lines,Maybe,False
+R0411,2025-11-14,Junior,Main Dining Hall,After 7 PM,4,2,3,3,Long lines,No,False
+R0412,2025-11-16,Junior,Main Dining Hall,12-1 PM,3,1,,1,Price/value,Yes,True
+R0413,2025-11-14,Freshman,Main Dining Hall,2-5 PM,4,3,2,3,Long lines,Maybe,False
+R0414,2025-11-11,Junior,Main Dining Hall,6-7 PM,4,2,5,,Long lines,Yes,True
+R0415,2025-11-19,Sophomore,Grab & Go Market,After 7 PM,4,3,3,2,Long lines,Maybe,False
+R0416,2025-11-05,Junior,Campus Center Food Court,6-7 PM,2,2,3,4,Long lines,Yes,True
+R0417,2025-11-04,Freshman,Main Dining Hall,12-1 PM,3,3,3,4,Long lines,Yes,True
+R0418,2025-11-20,Freshman,Campus Center Food Court,6-7 PM,1,1,3,3,Long lines,Maybe,True
+R0419,2025-11-19,Sophomore,Main Dining Hall,6-7 PM,3,2,4,4,Long lines,Yes,True
+R0420,2025-11-03,Sophomore,Main Dining Hall,12-1 PM,2,3,2,1,Hours,Yes,True
