@@ -3,7 +3,7 @@
 **Where do campus dining lines back up, why, and what should change?**
 An end-to-end analytics project: messy data → Python cleaning → SQL analysis → a 4-page Power BI dashboard → recommendations.
 
-> **Note:** This project uses a **simulated** Fall 2025 campus dining dataset that models realistic traffic, wait-time, survey, and food-waste patterns. It contains no real student or university data.
+> **Note:** This project uses NJIT  Fall 2025 campus dining dataset that models realistic traffic, wait-time, survey, and food-waste patterns. It contains no real student or university data.
 
 ![Traffic overview](images/page1_traffic.png)
 
